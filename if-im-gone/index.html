@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>If I'm Gone App</title>
+<meta name="description" content="If I'm Gone gathers what your family would need if something happened to you — accounts, documents, people to call, wishes and letters — in one calm, private place on your iPhone or iPad. No account, no ads, no tracking.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/if-im-gone/">
+<meta property="og:title" content="If I'm Gone, for iPhone and iPad">
+<meta property="og:description" content="Everything your family would need, in one calm, private place.">
+<meta property="og:image" content="https://cyberfugue.github.io/if-im-gone/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cyberfugue.github.io/if-im-gone/img/share.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+  /* the app icon's midnight blue and gold: deliberately one theme */
+  :root {
+    --ground: #070b16;
+    --navy: #0f172a;
+    --card: #131d33;
+    --ink: #f4efe4;
+    --dim: #f4efe4b3;
+    --gold: #e3bd6e;
+    --gold-l: #f7e2ad;
+    --line: rgba(244, 239, 228, 0.13);
+    --display: "Cormorant Garamond", Garamond, Georgia, serif;
+    --body: "Source Sans 3", -apple-system, "Segoe UI", system-ui, sans-serif;
+    --gutter: max(16px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ground); }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 1.1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  .hero { text-align: center; padding: calc(3.5rem + env(safe-area-inset-top, 0px)) var(--gutter) clamp(3rem, 8vh, 5rem); background: radial-gradient(110% 70% at 50% 0%, #2a3a5c 0%, var(--navy) 45%, transparent 80%); }
+  .hero .icon { width: 8.5rem; margin: 0 auto; border-radius: 1.9rem; box-shadow: 0 0 0 1px rgba(227,189,110,.35), 0 24px 60px rgba(0,0,0,.55), 0 0 80px rgba(255,217,160,.18); }
+  .kicker { letter-spacing: .22em; font-size: .8rem; color: var(--dim); text-transform: uppercase; margin: 1.8rem 0 0; }
+  h1 { font-family: var(--display); font-weight: 600; margin: .4rem 0 0; font-size: clamp(3rem, 12vw, 5.6rem); line-height: 1; color: var(--gold-l); text-shadow: 0 0 40px rgba(227,189,110,.25); }
+  .lede { max-width: 34rem; margin: 1.2rem auto 0; font-family: var(--display); font-size: clamp(1.35rem, 4vw, 1.6rem); line-height: 1.4; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 2rem; }
+  .btn { display: inline-block; border: 1px solid rgba(227,189,110,.65); padding: .8em 1.6em; font-weight: 600; letter-spacing: .04em; font-size: 1rem; color: var(--ink); text-decoration: none; border-radius: 999px; background: rgba(227,189,110,.08); }
+  .btn.soon { cursor: default; }
+  .note { margin: 1rem 0 0; color: var(--dim); font-size: .98rem; }
+
+  section { padding: clamp(2.5rem, 8vw, 5rem) var(--gutter); }
+  h2 { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; margin: 0 0 1rem; color: var(--gold-l); }
+  .intro { text-align: center; max-width: 40rem; margin: 0 auto; }
+  .intro p { margin: 0 0 1rem; }
+
+  .feature { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; max-width: 60rem; margin: 0 auto; padding: clamp(2rem, 6vw, 3.5rem) 0; border-top: 1px solid var(--line); }
+  .feature h3 { font-family: var(--display); font-weight: 600; font-size: clamp(1.7rem, 4.5vw, 2.2rem); line-height: 1.15; margin: 0 0 .8rem; }
+  .feature p { margin: 0 0 .8rem; color: var(--dim); }
+  .phone { justify-self: center; width: min(17rem, 72vw); border-radius: 2.2rem; padding: .5rem; background: linear-gradient(160deg, #e6c27a, #8a6528 75%); box-shadow: 0 30px 60px rgba(0,0,0,.6), 0 0 60px rgba(227,189,110,.12); }
+  .phone img { border-radius: 1.75rem; width: 100%; aspect-ratio: 393 / 852; object-fit: cover; object-position: top; }
+  @media (min-width: 760px) {
+    .feature { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .feature:nth-of-type(even) .phone { order: -1; }
+  }
+
+  .list { list-style: none; margin: 2rem auto 0; padding: 0; max-width: 64rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.1rem 1.25rem; }
+  .list b { display: block; font-family: var(--display); font-size: 1.35rem; font-weight: 600; color: var(--gold-l); margin-bottom: .2rem; }
+  .list span { color: var(--dim); font-size: 1rem; }
+
+  .private { max-width: 44rem; margin: 0 auto; border: 1px solid rgba(227,189,110,.5); border-radius: 18px; padding: clamp(1.4rem, 4vw, 2.2rem); background: radial-gradient(ellipse at 50% 0%, rgba(227,189,110,.12), transparent 70%), var(--card); }
+  .private p { margin: 0 0 .9rem; }
+  .private p:last-child { margin: 0; }
+
+  footer { padding: 2.5rem var(--gutter) calc(2.5rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); text-align: center; color: var(--dim); font-size: .95rem; }
+  footer nav { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin-bottom: .8rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="icon" src="icon.png" alt="The If I'm Gone icon: a gold dove carrying a sealed letter, in a gold ring on midnight blue" width="512" height="512">
+  <p class="kicker">For iPhone and iPad</p>
+  <h1>If I'm Gone</h1>
+  <p class="lede">Everything your family would need if something happened to you, in one calm, private place.</p>
+  <div class="ctas">
+    <!-- when the app is live, make this a link to its App Store page and drop "soon" -->
+    <span class="btn soon">Coming soon to the App Store</span>
+  </div>
+  <p class="note">$4.99 once, shared with your family through Family Sharing. No subscription, no ads, no account.</p>
+</header>
+
+<section>
+  <div class="intro">
+    <h2>A plan, written while you can</h2>
+    <p>When someone dies or suddenly can't speak for themselves, the people they love are left to find passwords, policies, bills and wishes in the worst week of their lives.</p>
+    <p>If I'm Gone lets you write it all down ahead of time — who to call, where the papers are, how to get into the accounts, what you'd want — and leaves your family a gentle, step-by-step guide to follow.</p>
+  </div>
+</section>
+
+<section>
+  <div class="feature">
+    <div>
+      <h3>Everything they'll need, in one calm place</h3>
+      <p>The dashboard greets your family by name, tells them you prepared this for them, and shows what to do first. A readiness score shows you what's still missing.</p>
+    </div>
+    <div class="phone"><img src="img/dashboard.jpg" alt="The dashboard: “Michael prepared this for you,” with an 88% plan readiness score and a First 24 Hours Guide button" width="780" height="1690" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h3>A gentle guide for the first 24 hours</h3>
+      <p>Only the things that matter right now: who to call, the funeral home, the employer, the will. Then the first week, the first month and beyond, one step at a time.</p>
+    </div>
+    <div class="phone"><img src="img/crisis.jpg" alt="The First 24 Hours page: “You are not alone,” with tiles to call family, call the funeral home, notify the employer and find the will" width="780" height="1690" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h3>For the moment they don't know where to start</h3>
+      <p>“I don't know where to start” asks what they need right now — money and bills, someone to call, the funeral, a missing document — and takes them straight there.</p>
+    </div>
+    <div class="phone"><img src="img/overwhelmed.jpg" alt="The “You can do this” page, asking what they need right now, with choices for money, someone to call, the funeral and documents" width="780" height="1690" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h3>Accounts and passwords, kept on your device</h3>
+      <p>Bank, email, phone, password manager: how to get in, the recovery steps and the trusted devices. Passwords sit behind a reveal button and never leave the device.</p>
+    </div>
+    <div class="phone"><img src="img/accounts.jpg" alt="The Account Access page, noting that everything is stored privately on this device, with a checking account and email account listed" width="780" height="1690" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h3>Leave the words that matter most</h3>
+      <p>Write letters to your partner, your children and your friends, plus the practical things only you know. Each one can be saved as a PDF to print.</p>
+    </div>
+    <div class="phone"><img src="img/letters.jpg" alt="The Letters page, with a letter to Grace, practical instructions, and a letter for the children" width="780" height="1690" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div>
+      <h3>Know exactly where every paper is</h3>
+      <p>The will, the deed, insurance policies, birth and marriage certificates: note where each one is kept, or attach a scan. The checklist shows which important ones still need a place.</p>
+    </div>
+    <div class="phone"><img src="img/documents.jpg" alt="The Documents page, with 13 of 18 locations confirmed and the will and home deed marked as found" width="780" height="1690" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="intro">
+    <h2>And the rest of it</h2>
+  </div>
+  <ul class="list" role="list">
+    <li><b>People who help</b><span>Family, the attorney, the accountant, neighbors — who to call first, and for what.</span></li>
+    <li><b>Money</b><span>Income, bills and autopays, so nothing is missed or cut off.</span></li>
+    <li><b>Employer and benefits</b><span>HR, life insurance, retirement and health coverage questions to ask.</span></li>
+    <li><b>House and vehicles</b><span>Mortgage, insurance, utilities and the things only you know about the house.</span></li>
+    <li><b>Wishes</b><span>Burial or cremation, the service, the music and readings, and where donations should go.</span></li>
+    <li><b>If you're ill or injured</b><span>A plan for when you're alive but can't manage things yourself.</span></li>
+    <li><b>Plain-English help</b><span>What probate, an executor and survivor benefits mean, and the numbers worth knowing.</span></li>
+    <li><b>Print it all</b><span>A one-page emergency card, a full binder, and a large-print “How to open” sheet for your family.</span></li>
+    <li><b>Your tone</b><span>Include gentle Bible verses and church wording, or keep it non-religious.</span></li>
+  </ul>
+</section>
+
+<section>
+  <div class="private">
+    <h2>Private by design</h2>
+    <p>Everything you enter stays on your iPhone or iPad. There is no account, no login, no server, no analytics and no tracking. We never see any of it.</p>
+    <p>Set a passcode and everything is encrypted with AES-256, and you can unlock it with Face ID. Turn on the monthly backup and an encrypted copy goes to your own iCloud Drive, sealed with your passcode. You can also export an encrypted backup file whenever you like.</p>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+  </nav>
+  <p>If I'm Gone · © 2026 Paul O'Brien</p>
+</footer>
+
+</body>
+</html>
