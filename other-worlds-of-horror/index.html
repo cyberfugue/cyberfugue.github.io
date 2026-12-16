@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Other Worlds of Horror</title>
+<meta name="description" content="The great horror novels in one app, read by a full cast, word by word, with every voice placed around you, and two ways to play every book. Dracula first. For iPhone, iPad and Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/other-worlds-of-horror/">
+<meta property="og:title" content="Other Worlds of Horror, for iPhone, iPad and Android">
+<meta property="og:description" content="Enter the book. Survive the story. The great horror novels, read by a full cast, with every voice placed around you.">
+<meta property="og:image" content="https://cyberfugue.github.io/other-worlds-of-horror/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cyberfugue.github.io/other-worlds-of-horror/img/share.jpg">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@0;1&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English+SC&display=swap">
+<style>
+  /* the shelf's own blue-black, bone and dried red, as in the app: deliberately one theme */
+  :root {
+    --ground: #0b0d14;
+    --ink: #e9e1cf;
+    --dim: #e9e1cf99;
+    --red: #b8433a;
+    --line: rgba(233, 225, 207, 0.14);
+    --display: "Libre Baskerville", Georgia, "Times New Roman", serif;
+    --display-sc: "IM Fell English SC", Georgia, serif;
+    --body: "Cormorant Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+    --gutter: max(16px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ground); }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 1.25rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--ink); text-decoration-color: var(--red); text-underline-offset: 3px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  .hero { text-align: center; padding: calc(2rem + env(safe-area-inset-top, 0px)) var(--gutter) clamp(2.5rem, 7vh, 4.5rem); background: radial-gradient(120% 70% at 50% 0%, #1c2233 0%, transparent 65%); }
+  .hero img { width: min(100%, 72rem); margin: 0 auto; border-radius: 6px; }
+  .kicker { font-family: var(--display-sc); letter-spacing: .3em; font-size: .85rem; color: var(--dim); text-transform: lowercase; margin: 1.4rem 0 0; }
+  h1 { font-family: var(--display); font-weight: 400; margin: .4rem 0 0; font-size: clamp(2.4rem, 8.5vw, 5rem); line-height: 1.02; letter-spacing: .01em; }
+  .tag { font-style: italic; color: var(--red); font-size: 1.35rem; margin: .5rem 0 0; }
+  .lede { max-width: 36rem; margin: 1.2rem auto 0; font-size: 1.3rem; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 1.8rem; }
+  .btn { display: inline-block; border: 1px solid rgba(184,67,58,.7); padding: .85em 1.5em; font-family: var(--display-sc); letter-spacing: .14em; font-size: .95rem; text-transform: lowercase; color: var(--ink); text-decoration: none; border-radius: 999px; }
+  .btn.soon { cursor: default; }
+  .note { margin: .9rem 0 0; color: var(--dim); font-size: 1.05rem; font-style: italic; }
+
+  section { padding: clamp(2.5rem, 8vw, 5rem) var(--gutter); }
+  .wrap { max-width: 68rem; margin: 0 auto; }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.1; margin: 0 0 1rem; }
+  .intro { text-align: center; max-width: 40rem; margin: 0 auto; }
+  .intro p { margin: 0 0 1rem; }
+  .center { text-align: center; }
+  blockquote { margin: 0 auto 1.4rem; max-width: 32rem; font-style: italic; color: var(--dim); font-size: 1.35rem; }
+
+  .books { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+  .book { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: var(--b-ground); border: 1px solid color-mix(in srgb, var(--b-accent) 40%, transparent); box-shadow: 0 14px 34px rgba(0,0,0,.5); }
+  .book img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .book div { padding: 1rem 1.2rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+  .book h3 { font-family: var(--display); font-weight: 400; font-size: 1.5rem; line-height: 1.1; margin: 0; color: var(--b-ink); }
+  .book .by { margin: .2rem 0 .7rem; color: var(--b-ink); opacity: .75; font-size: 1.05rem; }
+  .book p { margin: 0 0 .8rem; color: var(--b-ink); font-size: 1.15rem; }
+  .book .free { color: var(--b-accent); font-size: 1.05rem; margin-top: auto; }
+  .book.soon { opacity: .7; }
+
+  .feature { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; max-width: 60rem; margin: 0 auto; padding: clamp(2rem, 6vw, 3.5rem) 0; border-top: 1px solid var(--line); }
+  .feature .num { font-family: var(--display); color: var(--red); font-size: 1.05rem; letter-spacing: .1em; }
+  .feature h3 { font-family: var(--display); font-weight: 400; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.15; margin: .2rem 0 .8rem; }
+  .feature p { margin: 0 0 .8rem; }
+  .phone { justify-self: center; width: min(17rem, 72vw); border-radius: 2.2rem; padding: .55rem; background: linear-gradient(145deg, #252a36, #0a0c12); box-shadow: 0 0 0 1px rgba(233,225,207,.12), 0 30px 60px rgba(0,0,0,.6), 0 0 60px rgba(184,67,58,.12); }
+  .phone img { border-radius: 1.7rem; width: 100%; aspect-ratio: 393 / 852; object-fit: cover; }
+  @media (min-width: 760px) {
+    .feature { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .feature:nth-of-type(even) .phone { order: -1; }
+  }
+
+  .offer { display: grid; gap: 1rem; grid-template-columns: 1fr; max-width: 64rem; margin: 1.5rem auto 0; }
+  .card { border: 1px solid var(--line); padding: 1.4rem 1.4rem 1.2rem; background: rgba(233,225,207,.03); border-radius: 14px; }
+  .card.all { border-color: rgba(184,67,58,.6); background: radial-gradient(ellipse at 50% 0%, rgba(184,67,58,.14), transparent 70%); }
+  .card h3 { font-family: var(--display-sc); font-weight: 400; letter-spacing: .16em; text-transform: lowercase; font-size: 1.05rem; margin: 0 0 .6rem; color: var(--red); }
+  .card ul { margin: 0; padding-left: 1.1rem; }
+  .card li { margin: .2rem 0; }
+  @media (min-width: 820px) { .offer { grid-template-columns: repeat(3, 1fr); } }
+
+  .about { max-width: 40rem; margin: 0 auto; }
+  .about p { margin: 0 0 1rem; }
+  footer { padding: 2.5rem var(--gutter) calc(2.5rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); text-align: center; color: var(--dim); font-size: 1.05rem; }
+  footer nav { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin-bottom: .8rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/hero.jpg" alt="Castle Dracula on its crag against a moonlit sky, above the dark forest of the Borgo Pass" width="1920" height="823">
+  <p class="kicker">The great horror novels · iPhone, iPad and Android</p>
+  <h1>Other Worlds of Horror</h1>
+  <p class="tag">Enter the book. Survive the story.</p>
+  <p class="lede">The great horror novels, each one a book you can read, hear and walk into. A full cast reads each one word by word, with every voice and sound placed around you and a world drawn live beside the text. Every book can be played two ways, and you choose.</p>
+  <div class="ctas">
+    <span class="btn soon">Coming to the App Store and Google Play</span>
+  </div>
+  <p class="note">The first chapter of every book is free. Each whole book is $3.99, or all of them $17.99, once.</p>
+</header>
+
+<section>
+  <div class="intro">
+    <h2>A shelf for the dark</h2>
+    <p>A young solicitor goes east to the Carpathians, to a client who never eats and casts no reflection. A student gathers the materials of life in a garret at Ingolstadt. The books that made horror are read here as their authors wrote them, by a full cast, word by word, and drawn and heard around you as they tell it.</p>
+  </div>
+
+  <div class="wrap">
+    <ul class="books" role="list">
+      <li class="book" style="--b-ground:#0b0d14;--b-ink:#e9e1cf;--b-accent:#b8433a">
+        <img src="img/dracula.jpg" alt="" width="1600" height="900" loading="lazy">
+        <div>
+          <h3>Dracula</h3>
+          <p class="by">Bram Stoker, 1897</p>
+          <p>Here is the novel as the dossier it is: every journal, letter, telegram, cutting and phonograph cylinder on its own paper. A full cast reads it, each voice in its place: Harker’s journal at your shoulder, Seward’s diary from the wax cylinder across the room, and the Count, alone of all the voices, never still.</p>
+          <p class="free">Chapter I free · <a href="support/#dracula">How it works</a></p>
+        </div>
+      </li>
+      <li class="book soon" style="--b-ground:#10141a;--b-ink:#e3e6e8;--b-accent:#8fb3c9">
+        <div>
+          <h3>Frankenstein</h3>
+          <p class="by">Mary Shelley</p>
+          <p>Walton’s letters from the ice, Victor’s tale within them, and the Creature’s tale within his. Coming next.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <article class="feature">
+      <div>
+        <div class="num">I</div>
+        <h3>Two ways to play every book</h3>
+        <p><strong>The Reading</strong> puts the novel first. Its world is drawn and heard beside it, and its great scenes open at the words that tell them. In Dracula there are seven: the calèche through the Borgo Pass, the Count crawling down the castle wall, the Demeter’s log, the storm at Whitby, Lucy’s tomb, Seward’s cylinders, and the race to the castle at sunset.</p>
+        <p><strong>The Game</strong> lays a game over the whole book. In Dracula it is <em>The Hunt</em>: gather every paper into Mina’s casebook as the text produces it, set the dates in order, carry the garlic, the crucifix and the Host, follow the way on the map, and account for every one of the fifty boxes of earth.</p>
+        <p>Nothing in either way changes what the book tells. You can switch at any moment, and your place and the voice stay where they were.</p>
+      </div>
+      <div class="phone"><img src="img/hunt.jpg" alt="The Casebook of the Hunt: the papers gathered so far, by date" width="786" height="1704" loading="lazy"></div>
+    </article>
+    <article class="feature">
+      <div>
+        <div class="num">II</div>
+        <h3>A full cast, word by word, all around you</h3>
+        <p>Each book is read by LibriVox’s dramatic cast, a voice for each person in it, and each word lights as it is spoken. Every voice and sound has its place, ahead, behind or through a wall. With headphones that follow the head (AirPods Pro or Max and the like), the sound stays where it is as you turn. Headphones are suggested but never required.</p>
+        <p>Tap any paragraph to hear it from there. You can change the speed, set a sleep timer that fades out, and play and pause from the lock screen and your headphones.</p>
+      </div>
+      <div class="phone"><img src="img/reading.jpg" alt="Jonathan Harker’s journal on its ruled leaf, the word being read lit, with the world drawn above" width="786" height="1704" loading="lazy"></div>
+    </article>
+    <article class="feature">
+      <div>
+        <div class="num">III</div>
+        <h3>Fear by suggestion, held with care</h3>
+        <p>Nothing appears, is heard or happens that the book does not tell, at the words that tell it. There are no jump scares the text has not earned, and no gore beyond the book’s own.</p>
+        <p>Nothing flashes more than three times a second, under any setting. <em>Gentler</em> turns flashes into slow changes of light and softens sudden sounds, and the touches in the hand can be turned off.</p>
+      </div>
+      <div class="phone"><img src="img/pass.jpg" alt="The Borgo Pass by night: the calèche’s lamps, the blue flame in the dark, the castle above" width="786" height="1704" loading="lazy"></div>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <h2>Begin free</h2>
+    <p>No subscription, no ads, no account.</p>
+  </div>
+  <div class="offer">
+    <div class="card">
+      <h3>Free</h3>
+      <ul>
+        <li>The first chapter of every book, with its reading, its world, its scenes and its game</li>
+        <li>In Dracula, the ride through the Borgo Pass</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Each whole book · $3.99</h3>
+      <ul>
+        <li>The rest of that book, read and heard</li>
+        <li>Both ways to play, all through</li>
+        <li>Restore it free on your other devices</li>
+      </ul>
+    </div>
+    <div class="card all">
+      <h3>All the books · $17.99</h3>
+      <ul>
+        <li>Every book on the shelf, whole</li>
+        <li>Every book added to Other Worlds of Horror later, at no further cost</li>
+        <li>One purchase, once</li>
+        <li>Restore it free on your other devices</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="about">
+    <h2 class="center">About Other Worlds of Horror</h2>
+    <p>It is the companion to <a href="../other-worlds/">Other Worlds</a>, built the same way. The texts and the LibriVox readings are in the public domain. The worlds drawn around them, the sound placed around you, the scenes and the games were made for these editions.</p>
+    <p>The app collects no data. It works on iPhone and iPad with iOS 15 or later, and on Android 7 or later. On iPhone Duo each book opens out in its own way as you unfold the phone, and keeps your place.</p>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+  </nav>
+  <p>Other Worlds of Horror · the great horror novels, read, heard and played</p>
+</footer>
+
+</body>
+</html>
