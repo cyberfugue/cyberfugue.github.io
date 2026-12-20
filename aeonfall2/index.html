@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aeonfall II: The Unwound Hours</title>
+<meta name="description" content="Aeonfall II: The Unwound Hours, the sequel to Aeonfall: an open-world time-travel RPG where medieval fantasy and science fiction share one sky. For iPhone and iPad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/aeonfall2/">
+<meta property="og:title" content="Aeonfall II: The Unwound Hours, for iPhone and iPad">
+<meta property="og:description" content="The last held hours came loose. Gather the Astrolabe's five shards across the ages, fly the Lark home, and wind the last hour.">
+<meta property="og:image" content="https://cyberfugue.github.io/aeonfall2/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cyberfugue.github.io/aeonfall2/img/share.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+  /* the game's own dress: night between two suns, brass, violet sand and starlight; deliberately one theme */
+  :root {
+    --night: #05040c;
+    --ink: #f2e8d0;
+    --ink-faint: #a89cba;
+    --brass: #e0b84a;
+    --brass-l: #f0d070;
+    --sand: #d6a8ff;
+    --star: #bfe8ff;
+    --bright: #fff6e0;
+    --line: rgba(224, 184, 74, 0.22);
+    --display: "Cinzel", Georgia, "Times New Roman", serif;
+    --body: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+    --gutter: max(16px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body { margin: 0; background: var(--night); color: var(--ink); font-family: var(--body); font-size: 1.15rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--brass-l); text-underline-offset: 3px; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* Thornby at dusk, and the Astrolabe coming apart over it */
+  .hero { position: relative; min-height: min(100svh, 62rem); display: grid; align-content: end; justify-items: center; text-align: center; padding: 0 var(--gutter) clamp(2.5rem, 8vh, 5rem); overflow: hidden; }
+  .hero picture, .hero picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; z-index: 0; image-rendering: pixelated; }
+  .hero::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(rgba(5,4,12,.05) 0%, rgba(5,4,12,0) 30%, rgba(5,4,12,.62) 62%, var(--night) 100%); }
+  .hero > *:not(picture) { position: relative; z-index: 2; }
+  .hero .kicker, .hero .lede, .hero .note { text-shadow: 0 0 12px var(--night), 0 0 4px var(--night), 0 1px 2px #000; }
+  .kicker { font-family: var(--display); letter-spacing: .32em; font-size: .78rem; color: var(--sand); text-transform: uppercase; margin: 0; }
+  .hero h1 { font-family: var(--display); font-weight: 600; margin: .4rem 0 0; font-size: clamp(3rem, 12vw, 6.6rem); letter-spacing: .12em; line-height: .95; color: var(--brass-l); text-shadow: 0 0 40px rgba(214,168,255,.55), 0 3px 0 #5a3a18; }
+  .hero h1 span { display: block; font-family: var(--body); font-weight: 400; font-size: .3em; font-style: italic; letter-spacing: .05em; color: var(--ink-faint); margin-top: .5em; text-shadow: none; }
+  .lede { max-width: 34rem; margin: 1.4rem auto 0; font-size: 1.2rem; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 1.8rem; }
+  .btn { display: inline-block; border: 1px solid var(--line); background: rgba(5,4,12,.55); padding: .85em 1.5em; font-family: var(--display); letter-spacing: .14em; font-size: .85rem; text-transform: uppercase; color: var(--ink); text-decoration: none; backdrop-filter: blur(4px); }
+  .btn.primary { border-color: rgba(224,184,74,.7); color: var(--bright); }
+  .btn.soon { cursor: default; }
+  .btn:not(.soon):hover { border-color: var(--brass-l); color: #fff; }
+  .note { margin: .9rem 0 0; color: var(--ink-faint); font-size: .95rem; font-style: italic; }
+
+  section { padding: clamp(3rem, 9vw, 6rem) var(--gutter); }
+  .wrap { max-width: 68rem; margin: 0 auto; }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 5.5vw, 2.6rem); line-height: 1.1; margin: 0 0 1rem; color: var(--bright); letter-spacing: .04em; }
+  .intro { text-align: center; max-width: 40rem; margin: 0 auto; }
+  .intro p { margin: 0 0 1rem; }
+  blockquote { margin: 1.6rem auto 0; max-width: 32rem; font-style: italic; color: var(--ink-faint); }
+
+  /* each feature beside a phone */
+  .feature { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; max-width: 60rem; margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 0; border-top: 1px solid var(--line); }
+  .feature .num { font-family: var(--display); color: var(--sand); font-size: 1rem; letter-spacing: .2em; }
+  .feature h3 { font-family: var(--display); font-weight: 400; font-size: clamp(1.45rem, 4.2vw, 2rem); line-height: 1.15; margin: .2rem 0 .8rem; color: var(--bright); }
+  .feature p { margin: 0 0 .8rem; }
+  .phone { justify-self: center; width: min(17rem, 72vw); border-radius: 2.2rem; padding: .55rem; background: linear-gradient(145deg, #2a2236, #0b0812); box-shadow: 0 0 0 1px rgba(224,184,74,.2), 0 30px 60px rgba(0,0,0,.6), 0 0 60px rgba(214,168,255,.12); }
+  .phone img { border-radius: 1.7rem; width: 100%; image-rendering: pixelated; }
+  @media (min-width: 760px) {
+    .feature { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .feature:nth-of-type(even) .phone { order: -1; }
+  }
+
+  /* what is in it, and what never will be */
+  .offer { display: grid; gap: 1rem; grid-template-columns: 1fr; max-width: 64rem; margin: 1.5rem auto 0; }
+  .card { border: 1px solid var(--line); padding: 1.4rem 1.4rem 1.2rem; background: rgba(224,184,74,.03); }
+  .card.whole { border-color: rgba(224,184,74,.55); background: radial-gradient(ellipse at 50% 0%, rgba(214,168,255,.12), transparent 70%); }
+  .card h3 { font-family: var(--display); font-weight: 400; letter-spacing: .18em; text-transform: uppercase; font-size: .85rem; margin: 0 0 .6rem; color: var(--brass); }
+  .card ul { margin: 0; padding-left: 1.1rem; }
+  .card li { margin: .2rem 0; }
+  @media (min-width: 860px) { .offer { grid-template-columns: 1.3fr 1fr; max-width: 52rem; } }
+  .center { text-align: center; }
+
+  /* the trailers: three upright films, side by side on a wide screen, in a row that scrolls sideways on a phone */
+  .trailers { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 3vw, 2rem); max-width: 56rem; margin: 1.6rem auto 0; }
+  .trailers figure { margin: 0; }
+  .trailers video { display: block; width: 100%; height: auto; aspect-ratio: 590 / 1280; border-radius: 1.2rem; border: 1px solid rgba(224,184,74,.45); background: #000; box-shadow: 0 24px 48px rgba(0,0,0,.5); }
+  .trailers figcaption { font-size: .95rem; line-height: 1.4; color: var(--ink-faint); margin-top: .6rem; text-align: center; }
+  .trailers figcaption strong { display: block; font-family: var(--display); font-weight: 400; letter-spacing: .08em; color: var(--bright); font-size: 1rem; }
+  @media (max-width: 759px) {
+    .trailers { display: flex; gap: 14px; margin: 1.4rem calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter) .6rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--brass) transparent; }
+    .trailers figure { flex: 0 0 auto; width: min(15rem, 68vw); scroll-snap-align: start; }
+  }
+
+  .about { max-width: 40rem; margin: 0 auto; }
+  .about p { margin: 0 0 1rem; }
+  footer { padding: 2.5rem var(--gutter) calc(2.5rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); text-align: center; color: var(--ink-faint); font-size: .95rem; }
+  footer nav { display: flex; gap: 1.6rem; justify-content: center; flex-wrap: wrap; margin-bottom: .8rem; font-family: var(--display); letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; }
+
+  /* the map of the game, as a card that opens it */
+  .mapcard { display: block; max-width: 56rem; margin: 1.6rem auto 0; border: 1px solid rgba(224,184,74,.45); background: #000; box-shadow: 0 24px 48px rgba(0,0,0,.5); text-decoration: none; color: inherit; }
+  .mapcard img { width: 100%; image-rendering: pixelated; }
+  .mapcard span { display: block; padding: .8rem 1rem; font-family: var(--display); letter-spacing: .14em; text-transform: uppercase; font-size: .85rem; color: var(--bright); text-align: center; border-top: 1px solid var(--line); }
+  .mapcard:hover { border-color: var(--brass-l); }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <picture>
+    <source media="(max-width: 700px)" srcset="img/hero-tall.jpg" width="780" height="1338">
+    <img src="img/hero.jpg" alt="A golden astrolabe ring in the dusk sky over dark hills, its five crystal shards spiralling out of it, and a standing stone on the green below" width="1920" height="824">
+  </picture>
+  <p class="kicker">The sequel to Aeonfall</p>
+  <h1>Aeonfall II<span>the unwound hours, for iPhone and iPad</span></h1>
+  <p class="lede">The last held hours came loose. Gather the Astrolabe’s five shards across the ages, fly the Lark home, and wind the last hour.</p>
+  <div class="ctas">
+    <!-- when the app is live, make this a link to its App Store page and drop "soon" -->
+    <span class="btn primary soon">Coming soon to the App Store</span>
+    <a class="btn" href="map/">See the map of the game</a>
+  </div>
+  <p class="note">The whole game. No ads, no in-app purchases, no account.</p>
+</header>
+
+<section>
+  <div class="intro">
+    <h2>Several stories, one sky</h2>
+    <p>Aeonfall II is a huge open-world role-playing game where medieval fantasy and science fiction share one sky, and several stories run side by side until they meet.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <article class="feature">
+      <div>
+        <div class="num">I</div>
+        <h3>The Unwinding</h3>
+        <p>Years after the Stillpoint broke, the last of the held hours came loose all at once. The Hourwell Astrolabe burst in your hand at Thornby, its five shards flew into five ages, and the Wandering Lark was flung out of her own day.</p>
+        <p>The same surge threw you across the Sundering Sea, onto the shore of a kingdom where your name is only a rumour. All you carry is the Astrolabe’s empty ring and a cracked Tether Bracer.</p>
+      </div>
+      <div class="phone"><img src="img/vales-hollow.jpg" alt="Vale’s Hollow in autumn: half-timbered houses, orange-leaved trees and a villager on the path" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">II</div>
+        <h3>A kingdom with troubles of its own</h3>
+        <p>Begin in Valoria, at the crossroads town of Vale’s Hollow, with bandits on the roads and King Joshua beset by three terrors and a plot in his own court. Unmask the plot in his court to win the Tide-Orb, and its gates open on Ostrevel, King Oswin’s realm.</p>
+      </div>
+      <div class="phone"><img src="img/king.jpg" alt="King Joshua in his court, welcoming the traveler, with topics to ask him about" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">III</div>
+        <h3>Turn the hours</h3>
+        <p>Seat the five shards in a great engine and the Astrolabe wakes again. On Caerwyn, where the first game began, it turns three ages on one ground: what you do in the past is still there in the present.</p>
+        <p>Eight years on, Thornby, Highmere and King Aldric are waiting for you across the sea.</p>
+      </div>
+      <div class="phone"><img src="img/astrolabe.jpg" alt="The Hourwell Astrolabe’s dial over Thornby, offering the Age of Dragons, Year 1219 of the Crown, and three hundred years on" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">IV</div>
+        <h3>Every age of Earth</h3>
+        <p>Stand in Thebes, in Florence in 1504, in a copper boomtown, at Cape Canaveral the day the astronauts came home, and in New Meridian in 2241. Drive a professor’s streamlined coupé up to speed through a mill town’s centuries, and ride a time machine from the Middle Ages to an Age of Ash.</p>
+      </div>
+      <div class="phone"><img src="img/florence.jpg" alt="Florence in 1504: a marble statue on a plinth above a paved square" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">V</div>
+        <h3>The shops of 1990</h3>
+        <p>Wander the Prairie Crossing Galleria on its opening day, rent a tape at ReelTown Video, and tune an old television to public-domain programmes. Walk two film lots in Los Angeles, every stage of them open.</p>
+      </div>
+      <div class="phone"><img src="img/galleria.jpg" alt="The Prairie Crossing Galleria: a food court of shop counters beside an indoor wood" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">VI</div>
+        <h3>Worlds through the Well-Wood</h3>
+        <p>A quiet forest of wells, each one a world: snowbound Thessemoor and its talking beasts, the river valley of Taruun and its eleven peoples, a Mars colony of 1893, and the old realm of Ostrevel.</p>
+      </div>
+      <div class="phone"><img src="img/thessemoor.jpg" alt="Thessemoor: a timbered hall and a talking badger beside the traveler" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">VII</div>
+        <h3>A causeway of saved worlds</h3>
+        <p>The Orrevites keep an archive of a thousand ended worlds, hanging in the dark. Trade them what you know for a leaf that carries you onto the causeway, and read what is left.</p>
+      </div>
+      <div class="phone"><img src="img/archive.jpg" alt="The Orrevite Archive at night: pale stone walls, a curator, and the relics in their alcoves" width="780" height="1696" loading="lazy"></div>
+    </article>
+
+    <article class="feature">
+      <div>
+        <div class="num">VIII</div>
+        <h3>Sail the stars</h3>
+        <p>Fly a saucer across the whole solar system, then take the helm of the Wandering Lark and cross between the stars: real stars with real astronomy, and Aeonfall’s own worlds, Caerwyn among them.</p>
+      </div>
+      <div class="phone"><img src="img/the-lark.jpg" alt="The Wandering Lark and the Silver Plover above a landing pad in the Solace system" width="780" height="1696" loading="lazy"></div>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <h2>The map of the game</h2>
+    <p>Every world and the road that reaches it, and Valoria drawn from its own ground, with its towns, delves and landings marked.</p>
+  </div>
+  <a class="mapcard" href="map/">
+    <img src="img/map.jpg" alt="The home isle of Valoria from above, with Vale’s Hollow, Greyhaven, Highcourt, Hallowmere and the isles and delves around them labelled" width="1120" height="754" loading="lazy">
+    <span>Open the map</span>
+  </a>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <h2>The whole chronicle</h2>
+    <p>Everything is in the game from the first tap.</p>
+  </div>
+  <div class="offer">
+    <div class="card whole">
+      <h3>In the game</h3>
+      <ul>
+        <li>Over a hundred quests, and an optional finale on Thornby green</li>
+        <li>Four schools of magic, each with its own words of power</li>
+        <li>Dozens of companions, each with a road of their own that ends in a friendship</li>
+        <li>Swords, bows, blasters and spells, in real-time combat</li>
+        <li>A house to build wall by wall, ships to sail, and a library of real public-domain books</li>
+        <li>A Church of the Redeemer in every age, and a faith to share with the people you meet</li>
+        <li>The law to keep, or break and answer for</li>
+        <li>Saves that follow you between iPhone and iPad through your own iCloud</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Never</h3>
+      <ul>
+        <li>No ads</li>
+        <li>No in-app purchases</li>
+        <li>No account or sign-in</li>
+        <li>No data collected</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="about">
+    <h2 class="center">About the game</h2>
+    <p>Aeonfall II is a single-player open-world role-playing game and the sequel to <a href="../aeonfall/">Aeonfall</a>. Its whole world is painted by its own code: every tile, person, creature and starship.</p>
+    <p>The game plays offline. The one exception is a television set in the world: when you tune it, it plays a public-domain programme from the Internet Archive. It works on iPhone and iPad.</p>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <a href="map/">The map</a>
+    <a href="../aeonfall/">Aeonfall</a>
+  </nav>
+  <p>Aeonfall II · the unwound hours · © 2026 Paul O'Brien</p>
+</footer>
+
+</body>
+</html>
