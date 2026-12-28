@@ -2,6 +2,8 @@
 
 The website for cyberfugue's apps, served by GitHub Pages from `main`.
 
+The front page, `index.html`, links to every app and game. When one is added, released or changes price, update its tile there and its line in the footer. `img/` holds only the front page's own pictures (Pace's icon and the share image); the rest come from each app's folder.
+
 Each immersive edition has its own folder, holding the app's three pages for the App Store, and these are the only copies of them:
 
 | Edition | Marketing URL | Support URL | Privacy Policy URL |
@@ -17,4 +19,4 @@ Aeonfall II's marketing page links its map of the game, at https://cyberfugue.gi
 
 The six books Other Worlds bundles no longer have editions of their own here; each one's help page lives under `other-worlds/support/<book>/`. The First Men in the Moon and Twenty Thousand Leagues under the Sea were made for Other Worlds, and their help is on `other-worlds/support/` itself.
 
-A new edition adds its folder here, with all three pages, before it goes to App Store review. The edition's own repository keeps no copy (its `CLAUDE.md` says so), and on its Vercel address, where the edition itself plays on the web, `/support/` and `/privacy/` redirect here.
+A new edition adds its folder here, with all three pages, and its tile on the front page, before it goes to App Store review. The edition's own repository keeps no copy (its `CLAUDE.md` says so), and on its Vercel address, where the edition itself plays on the web, `/support/` and `/privacy/` redirect here.
