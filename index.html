@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>cyberfugue apps and games</title>
+<meta name="description" content="Every app and game by cyberfugue: The Borkins Games, Aeonfall, Aeonfall II, Realms of Oz, Other Worlds, Other Worlds of Horror, The Oz Books, If I'm Gone and Pace.">
+<link rel="canonical" href="https://cyberfugue.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/">
+<meta property="og:title" content="cyberfugue apps and games">
+<meta property="og:description" content="Role-playing games, classic books you can walk into, and two apps for harder days.">
+<meta property="og:image" content="https://cyberfugue.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="borkins/icon.png">
+<link rel="apple-touch-icon" href="borkins/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@600&family=Goudy+Bookletter+1911&family=Hanken+Grotesk:wght@400;600;700&family=IM+Fell+English&family=Libre+Baskerville&family=Press+Start+2P&display=swap">
+<style>
+:root { color-scheme: light dark; --bg: #fff; --ink: #151515; --dim: #5a5a5a; --rule: #d9d9d9; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151515; --ink: #f4f4f4; --dim: #b0b0b0; --rule: #3a3a3a; } }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 "Hanken Grotesk", system-ui, sans-serif; }
+header, main, footer { max-width: 1320px; margin: auto; padding-inline: max(16px, 3vw, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)); }
+a { color: inherit; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+header { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 40px; padding-block: 28px 32px; }
+h1 { margin: 0; font-size: clamp(36px, 5vw, 52px); line-height: 1; letter-spacing: -.035em; }
+header p { margin: 0; flex: 1 1 300px; max-width: 46ch; color: var(--dim); }
+nav { display: flex; gap: 24px; }
+nav a { display: flex; align-items: center; min-height: 44px; font-weight: 600; }
+header nav { margin-block-end: -10px; }
+@media (min-width: 961px) { header nav { margin-inline-start: auto; } }
+
+section { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; padding-block-end: 48px; scroll-margin-top: 16px; }
+h2 { grid-column: 1 / -1; margin: 0; font-size: 26px; line-height: 1.2; letter-spacing: -.02em; }
+
+/* each tile wears its own app's colours and lettering; the whole tile is the link */
+article { position: relative; grid-column: span 6; display: flex; flex-direction: column; overflow: hidden; border-radius: 6px; background: var(--c); color: var(--t); }
+article.slim { grid-column: span 3; }
+.art { height: clamp(230px, 29vw, 380px); overflow: hidden; }
+.art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--at, center); transition: transform .5s; }
+article:hover .art img { transform: scale(1.03); }
+.icon .art { height: auto; padding: 28px 24px 0; }
+.icon .art img { width: 112px; height: 112px; border-radius: 25px; }
+.text { flex: 1; display: flex; flex-direction: column; padding: 20px 24px 12px; }
+h3 { margin: 0 0 8px; font: var(--f); line-height: 1.15; }
+h3 a { text-decoration: none; }
+h3 a::after { content: ""; position: absolute; inset: 0; }
+h3 a:focus-visible { outline: none; }
+article:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+.text p { margin: 0 0 8px; max-width: 58ch; }
+.get { display: flex; flex-wrap: wrap; align-items: center; column-gap: 16px; margin-top: auto; font-size: 15px; }
+.get a { position: relative; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+
+footer { border-top: 1px solid var(--rule); padding-block: 32px 48px; }
+footer ul { list-style: none; margin: 16px 0 24px; padding: 0; columns: 3 300px; column-gap: 40px; }
+footer li { display: flex; align-items: center; gap: 16px; break-inside: avoid; border-bottom: 1px solid var(--rule); font-size: 15px; }
+footer li span { flex: 1; }
+footer li a { display: flex; align-items: center; min-height: 44px; }
+footer p { margin: 0; color: var(--dim); }
+
+@media (max-width: 960px) {
+  article, article.slim { grid-column: span 6; }
+  #games article:first-of-type { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  article, article.slim { grid-column: 1 / -1; }
+  .art { height: 240px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .art img { transition: none; }
+  article:hover .art img { transform: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>cyberfugue</h1>
+  <p>Role-playing games, classic books you can walk into, and two apps for harder days.</p>
+  <nav aria-label="Sections"><a href="#games">Games</a><a href="#books">Books</a><a href="#life">Life</a></nav>
+</header>
+
+<main>
+<section id="games" aria-labelledby="h-games">
+  <h2 id="h-games">Games</h2>
+
+  <article style="--c:#ffcf3f;--t:#1c1b2d;--f:400 clamp(18px,2vw,24px) 'Press Start 2P',monospace">
+    <div class="art"><img src="borkins/img/iso9.png" alt="Bella the Pomeranian in a neon-blue town square, in 3D-looking pixel art" style="image-rendering:pixelated"></div>
+    <div class="text">
+      <h3><a href="borkins/">The Borkins Games</a></h3>
+      <p>Eleven stories starring Bella, a small, very fluffy Pomeranian with about four hundred aliases. Play each as a retro RPG, a puzzle adventure, an isometric platformer or a text adventure.</p>
+      <div class="get"><a href="https://borkins.vercel.app/">Play in your browser</a><span>Free</span></div>
+    </div>
+  </article>
+
+  <article class="slim" style="--c:#3b1c56;--t:#fff3dc;--f:600 24px Cinzel,Georgia,serif;--at:50% 16%">
+    <div class="art"><img src="aeonfall2/img/hero-tall.jpg" alt="A glowing brass astrolabe over hills at dusk"></div>
+    <div class="text">
+      <h3><a href="aeonfall2/">Aeonfall II: The Unwound Hours</a></h3>
+      <p>Gather the Astrolabe’s five shards across the ages in a huge open-world RPG.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/aeonfall-ii-the-unwound-hours/id6850259588">App Store</a><span>Free to start</span></div>
+    </div>
+  </article>
+
+  <article class="slim" style="--c:#e3bd68;--t:#2a1a0c;--f:600 24px Cinzel,Georgia,serif;--at:50% 20%">
+    <div class="art"><img src="aeonfall/video/earth.jpg" alt="The squire among the obelisks of ancient Thebes"></div>
+    <div class="text">
+      <h3><a href="aeonfall/">Aeonfall</a></h3>
+      <p>A squire, a fallen star, and an astrolabe that turns the hours. The time-travelling fantasy RPG where it begins.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/aeonfall/id6830358529">App Store</a><span>$1.99</span></div>
+    </div>
+  </article>
+</section>
+
+<section id="books" aria-labelledby="h-books">
+  <h2 id="h-books">Books to walk into</h2>
+
+  <article style="--c:#0b5a35;--t:#fdf6dc;--f:400 34px 'Goudy Bookletter 1911',Georgia,serif;--at:50% 52%">
+    <div class="art"><img src="worlds-of-oz/img/land.jpg" alt="The Red Wagon on the yellow brick road before the Emerald City’s walls" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="worlds-of-oz/">Realms of Oz</a></h3>
+      <p>All fourteen of L. Frank Baum’s Oz books, read aloud with their first pictures, and the whole Land of Oz to walk, fly and ride through.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/realms-of-oz/id6836583135">App Store</a><span>Free to start</span></div>
+    </div>
+  </article>
+
+  <article style="--c:#2b2530;--t:#f3e8cd;--f:400 34px 'IM Fell English',Georgia,serif">
+    <div class="art"><img src="other-worlds/img/hero.jpg" alt="Six gilded arched windows, each looking into a different book" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="other-worlds/">Other Worlds</a></h3>
+      <p>Eight classic journeys beyond the world we see, from Flatland to The War of the Worlds. Read each one, hear it word by word, and step inside.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/other-worlds/id6834891348">App Store</a><span>Free to start</span></div>
+    </div>
+  </article>
+
+  <article style="--c:#7d231f;--t:#fff0e6;--f:400 28px 'Libre Baskerville',Georgia,serif">
+    <div class="art"><img src="other-worlds-of-horror/img/dracula.jpg" alt="A snowbound Carpathian pass at sunset" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="other-worlds-of-horror/">Other Worlds of Horror</a></h3>
+      <p>Dracula, Frankenstein, Jekyll and Hyde and more, read by a full cast with every voice placed around you. Enter the book. Survive the story.</p>
+      <div class="get"><a href="other-worlds-of-horror/">See the book list</a><span>Coming soon</span></div>
+    </div>
+  </article>
+
+  <article style="--c:#f3e9c9;--t:#1c2a23;--f:400 34px 'Goudy Bookletter 1911',Georgia,serif;--at:50% 48%">
+    <div class="art"><img style="width:109%" src="oz/img/hero.jpg" alt="W. W. Denslow’s drawing of Dorothy, Toto and the Cowardly Lion" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="oz/">The Oz Books</a></h3>
+      <p>All thirty-two public-domain Oz books, with every one of their original pictures and a map of every journey.</p>
+      <div class="get"><a href="oz/">Look inside</a><span>Coming soon</span></div>
+    </div>
+  </article>
+</section>
+
+<section id="life" aria-labelledby="h-life">
+  <h2 id="h-life">For harder days</h2>
+
+  <article class="icon" style="--c:#17294d;--t:#f7f1e4;--f:600 36px 'Cormorant Garamond',Georgia,serif">
+    <div class="art"><img src="if-im-gone/icon.png" alt="" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="if-im-gone/">If I’m Gone</a></h3>
+      <p>Everything your family would need if something happened to you: accounts, documents, people to call, wishes and letters, in one calm, private place.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/if-im-gone/id6842153024">App Store</a><span>$4.99 once</span></div>
+    </div>
+  </article>
+
+  <article class="icon" style="--c:#ffc9bd;--t:#3a1a1a;--f:700 30px 'Hanken Grotesk',system-ui,sans-serif">
+    <div class="art"><img src="img/pace-icon.jpg" alt="" loading="lazy"></div>
+    <div class="text">
+      <h3><a href="https://apps.apple.com/us/app/pace-energy-envelope/id6761128913">Pace</a></h3>
+      <p>Energy pacing for people with ME/CFS, Long COVID, MS, Parkinson’s, fibromyalgia or lupus. Log check-ins and symptoms, and see your energy over time.</p>
+      <div class="get"><a href="https://apps.apple.com/us/app/pace-energy-envelope/id6761128913">App Store</a><span>Free</span></div>
+    </div>
+  </article>
+</section>
+</main>
+
+<footer>
+  <h2>Help and privacy</h2>
+  <ul>
+    <li><span>The Borkins Games</span><a href="borkins/support/">Support</a><a href="borkins/privacy/">Privacy</a></li>
+    <li><span>Aeonfall II</span><a href="aeonfall2/support/">Support</a><a href="aeonfall2/privacy/">Privacy</a></li>
+    <li><span>Aeonfall</span><a href="aeonfall/support/">Support</a><a href="aeonfall/privacy/">Privacy</a></li>
+    <li><span>Realms of Oz</span><a href="worlds-of-oz/support/">Support</a><a href="worlds-of-oz/privacy/">Privacy</a></li>
+    <li><span>Other Worlds</span><a href="other-worlds/support/">Support</a><a href="other-worlds/privacy/">Privacy</a></li>
+    <li><span>Other Worlds of Horror</span><a href="other-worlds-of-horror/support/">Support</a><a href="other-worlds-of-horror/privacy/">Privacy</a></li>
+    <li><span>The Oz Books</span><a href="oz/support/">Support</a><a href="oz/privacy/">Privacy</a></li>
+    <li><span>If I’m Gone</span><a href="if-im-gone/support/">Support</a><a href="if-im-gone/privacy/">Privacy</a></li>
+    <li><span>Pace</span><a href="pace-support.html">Support</a><a href="pace-privacy.html">Privacy</a></li>
+  </ul>
+  <p>App Store apps are for iPhone and iPad. Prices are for the US store.</p>
+</footer>
+</body>
+</html>
