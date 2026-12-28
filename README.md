@@ -15,7 +15,7 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | If I'm Gone | https://cyberfugue.github.io/if-im-gone/ | …/if-im-gone/support/ | …/if-im-gone/privacy/ |
 | Aeonfall II: The Unwound Hours | https://cyberfugue.github.io/aeonfall2/ | …/aeonfall2/support/ | …/aeonfall2/privacy/ |
 | The Borkins Games (web games at borkins.vercel.app) | https://cyberfugue.github.io/borkins/ | …/borkins/support/ | …/borkins/privacy/ |
-| Pace (iPhone only) | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
+| Pace | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
 
 Pace's App Store listing names those three addresses, so its pages stay at the root; `pace/` holds their pictures.
 
