@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Borkins Games</title>
+<meta name="description" content="Eleven free pixel-art games starring Bella Maria Borkins O’Brien, a black and white Pomeranian. Each story comes three ways: a retro RPG, a side-view puzzle adventure and a 3D-looking isometric platformer. Play in your browser.">
+<meta property="og:title" content="The Borkins Games">
+<meta property="og:description" content="Eleven free pixel-art games starring a very fluffy Pomeranian, each in three ways to play. Right in your browser.">
+<meta property="og:image" content="https://cyberfugue.github.io/borkins/img/iso8.png">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<style>
+  /* the games' own dress: night-sky navy, butter gold and a pixel font for headings */
+  :root {
+    --night: #12112a; --panel: #1c1b3d; --ink: #f6f2e8; --ink-faint: #b8b4d8;
+    --gold: #ffcf3f; --pink: #ff7ab0; --mint: #9dff8a; --teal: #29e0c8; --violet: #c89aff;
+    --line: rgba(255, 207, 63, 0.28);
+    --pixel: "Press Start 2P", ui-monospace, monospace;
+    --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body { margin: 0; min-height: 100vh; color: var(--ink); font-family: var(--body); font-size: 1.08rem; line-height: 1.6;
+    background: radial-gradient(ellipse at 50% -10%, rgba(200,154,255,.18), transparent 60%), var(--night); -webkit-font-smoothing: antialiased; }
+  main { max-width: 40rem; margin: 0 auto; padding: calc(48px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(64px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px)); }
+  .kicker { font-family: var(--pixel); font-size: .62rem; letter-spacing: .12em; color: var(--pink); text-transform: uppercase; margin: 0; line-height: 1.8; }
+  h1 { font-family: var(--pixel); font-weight: 400; font-size: clamp(1.4rem, 6vw, 2.1rem); line-height: 1.35; margin: .6rem 0 1.2rem; color: var(--gold); text-shadow: 3px 3px 0 #000; }
+  h2 { font-family: var(--pixel); font-weight: 400; font-size: .85rem; line-height: 1.6; margin: 2.4rem 0 .7rem; color: var(--ink); }
+  p { margin: 0 0 .9rem; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  img.shot { display: block; width: 100%; height: auto; image-rendering: pixelated; border: 3px solid #000; box-shadow: 0 0 0 2px #4b5399; margin: .4rem 0 1rem; }
+  .contact { border: 2px solid var(--gold); padding: 1rem 1.2rem; margin: 0 0 1rem; background: var(--panel); box-shadow: 4px 4px 0 #000; }
+  .contact p { margin: 0; }
+  .contact a { overflow-wrap: anywhere; }
+  .hint { color: var(--ink-faint); font-size: .98rem; }
+  kbd { font-family: ui-monospace, monospace; font-size: .9em; background: var(--panel); border: 1px solid #4b5399; border-bottom-width: 2px; padding: 0 .35em; border-radius: 3px; }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--ink-faint); font-size: .95rem; }
+  footer a { margin-right: 1rem; }
+  .play { display: inline-block; font-family: var(--pixel); font-size: .8rem; color: #1b1a24; background: var(--gold); text-decoration: none; padding: .9rem 1.2rem; border: 3px solid #000; box-shadow: 4px 4px 0 #000; margin: .4rem 0 1.4rem; }
+  .play:hover, .play:focus-visible { background: #fff0a0; }
+  .way { margin: 0 0 2rem; }
+  .way h3 { font-family: var(--pixel); font-weight: 400; font-size: .72rem; line-height: 1.6; margin: 0 0 .4rem; }
+  ol.parts { padding-left: 1.4rem; margin: 0 0 1rem; }
+  ol.parts li { margin: 0 0 .5rem; }
+  ol.parts b { color: var(--gold); font-weight: 600; }
+  ul.facts { list-style: none; padding: 0; margin: 0 0 1rem; }
+  ul.facts li { padding-left: 1.4rem; position: relative; margin: 0 0 .45rem; }
+  ul.facts li::before { content: ""; position: absolute; left: 0; top: .55em; width: .55rem; height: .55rem; background: var(--gold); box-shadow: 2px 2px 0 #000; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Free · in your browser · phone, tablet or computer</p>
+  <h1>The Borkins Games</h1>
+  <p>Meet Bella Maria Borkins O’Brien: a small, very fluffy, black and white Pomeranian. Also known as Richard Valley. Also known as about four hundred other people, depending on the day.</p>
+  <p>She has escaped an airport, out-barked a robot copy of herself, busted ghosts, cracked a snack-factory vault, dug up pirate treasure, solved a jingle-bell heist and, with her best friend Belinda, driven a stink-powered Subaru through 130 years of her own family’s history.</p>
+  <a class="play" href="https://borkins.vercel.app/">▶ Play now</a>
+  <img class="shot" src="img/iso8.png" width="1248" height="768" alt="An isometric pixel-art living room. Bella, a tiny black and white Pomeranian, and Belinda, a yellow Labrador, stand near Mom and Dad.">
+
+  <h2>Eleven stories. Three ways to play.</h2>
+  <p>Every story in the series comes as three complete games, so you can play the same adventure the way you like best, or all three ways.</p>
+
+  <div class="way">
+    <h3 style="color:var(--gold)">The original RPGs</h3>
+    <p>Top-down, turn-based retro role-playing games. Explore, rummage through counters and trash cans, level up, unlock superhero moves and bork your way through battles.</p>
+    <img class="shot" src="img/rpg.png" width="1280" height="832" alt="A top-down pixel-art house with Bella, her family and a robot dog.">
+  </div>
+  <div class="way">
+    <h3 style="color:var(--mint)">Retold</h3>
+    <p>The same stories as tiny side-view puzzle adventures. Carry one thing at a time in your mouth, watch the noise meter, and bark at exactly the right moment.</p>
+    <img class="shot" src="img/retold.png" width="1152" height="648" alt="A side-view pixel-art room with a ‘Spring Break’ sign, Bella, Mom, Dad and Belinda.">
+  </div>
+  <div class="way">
+    <h3 style="color:var(--violet)">Isometric</h3>
+    <p>A new dimension, in 3D-looking pixel art. Climb furniture and luggage towers for hidden poops, bark to stun enemies, stomp the bosses, and in the time-travel trilogy, tell Belinda to sit so you can jump off her back to reach high places.</p>
+    <img class="shot" src="img/iso9.png" width="1248" height="768" alt="An isometric pixel-art street thirty years in the future, with purple skyscrapers, cyan trees and a flying blue car.">
+  </div>
+
+  <h2>The story, in order</h2>
+  <ol class="parts" start="0">
+    <li><b>Lil’ Borkins: What’s Her Name?</b> A brand-new puppy, a whole house to explore and a very first bath.</li>
+    <li><b>Airport Escape.</b> Break out of the pet carrier and make it to Mom’s Subaru.</li>
+    <li><b>Richard 2.0: Borkins Returns.</b> A robot copy of Bella is loose in Hockimakockimapoopidapoopidydoo.</li>
+    <li><b>Borkbusters.</b> Bark to reveal invisible ghosts and trap them in the Bork Jar.</li>
+    <li><b>The Great Snout Wafer Heist.</b> Assemble a crew and crack the Baron’s vault.</li>
+    <li><b>Borkins Ahoy! The Golden Squeaky Bone.</b> A treasure map, a grumpy gull and a pirate crab.</li>
+    <li><b>Richard Rebooted.</b> Team up with RICHARD 2.0. Stand on each other’s heads.</li>
+    <li><b>Borkins P.I.: The Missing Jingle Bell.</b> Follow the scent trail and catch the thief.</li>
+    <li><b>Bork to the Future.</b> Thirty years back, to make sure Great-Grandpa Barkley gets the girl.</li>
+    <li><b>Bork to the Future II.</b> Thirty years forward, and a timeline gone very gloomy.</li>
+    <li><b>Bork to the Future III.</b> The Old West, a noon showdown and a runaway train.</li>
+  </ol>
+  <img class="shot" src="img/iso10.png" width="1248" height="768" alt="An isometric pixel-art town square at night, thirty years ago, with a brand-new clock tower.">
+  <p class="hint">Play them in story order, or don’t. She won’t mind.</p>
+
+  <h2>Good to know</h2>
+  <ul class="facts">
+    <li>Completely free. No ads, no purchases, no accounts and no sign-ups.</li>
+    <li>Plays in any modern browser. On phones and tablets an on-screen joystick and buttons appear.</li>
+    <li>Your progress saves itself on your own device. Nothing is collected about you; the <a href="privacy/">privacy policy</a> has the details.</li>
+    <li>Family friendly: the worst thing that happens is a bath. And quite a lot of poop.</li>
+  </ul>
+  <a class="play" href="https://borkins.vercel.app/">▶ Play the Borkins games</a>
+
+  <footer>
+    <a href="support/">Support</a><a href="privacy/">Privacy</a><a href="mailto:cyberfugue@gmail.com?subject=The%20Borkins%20Games">cyberfugue@gmail.com</a>
+    <p style="margin-top:.8rem">a chicle pum pum!!!</p>
+  </footer>
+</main>
+</body>
+</html>

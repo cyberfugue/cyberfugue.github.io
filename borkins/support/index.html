@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Borkins Games: Support</title>
+<meta name="description" content="Help with the Borkins games: controls, saving, sound, and how to get in touch.">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<style>
+  /* the games' own dress: night-sky navy, butter gold and a pixel font for headings */
+  :root {
+    --night: #12112a; --panel: #1c1b3d; --ink: #f6f2e8; --ink-faint: #b8b4d8;
+    --gold: #ffcf3f; --pink: #ff7ab0; --mint: #9dff8a; --teal: #29e0c8; --violet: #c89aff;
+    --line: rgba(255, 207, 63, 0.28);
+    --pixel: "Press Start 2P", ui-monospace, monospace;
+    --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body { margin: 0; min-height: 100vh; color: var(--ink); font-family: var(--body); font-size: 1.08rem; line-height: 1.6;
+    background: radial-gradient(ellipse at 50% -10%, rgba(200,154,255,.18), transparent 60%), var(--night); -webkit-font-smoothing: antialiased; }
+  main { max-width: 40rem; margin: 0 auto; padding: calc(48px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(64px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px)); }
+  .kicker { font-family: var(--pixel); font-size: .62rem; letter-spacing: .12em; color: var(--pink); text-transform: uppercase; margin: 0; line-height: 1.8; }
+  h1 { font-family: var(--pixel); font-weight: 400; font-size: clamp(1.4rem, 6vw, 2.1rem); line-height: 1.35; margin: .6rem 0 1.2rem; color: var(--gold); text-shadow: 3px 3px 0 #000; }
+  h2 { font-family: var(--pixel); font-weight: 400; font-size: .85rem; line-height: 1.6; margin: 2.4rem 0 .7rem; color: var(--ink); }
+  p { margin: 0 0 .9rem; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  img.shot { display: block; width: 100%; height: auto; image-rendering: pixelated; border: 3px solid #000; box-shadow: 0 0 0 2px #4b5399; margin: .4rem 0 1rem; }
+  .contact { border: 2px solid var(--gold); padding: 1rem 1.2rem; margin: 0 0 1rem; background: var(--panel); box-shadow: 4px 4px 0 #000; }
+  .contact p { margin: 0; }
+  .contact a { overflow-wrap: anywhere; }
+  .hint { color: var(--ink-faint); font-size: .98rem; }
+  kbd { font-family: ui-monospace, monospace; font-size: .9em; background: var(--panel); border: 1px solid #4b5399; border-bottom-width: 2px; padding: 0 .35em; border-radius: 3px; }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--ink-faint); font-size: .95rem; }
+  footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">The Borkins Games</p>
+  <h1>Help &amp; support</h1>
+
+  <div class="contact">
+    <p>Stuck, found a bug, or a save won’t load? Write to <a href="mailto:cyberfugue@gmail.com?subject=The%20Borkins%20Games">cyberfugue@gmail.com</a>.</p>
+  </div>
+  <p class="hint">Say which game and version (for example “Part 9, Isometric”), which device and browser you’re using, and what happened. You’ll get a reply as soon as possible.</p>
+
+  <h2>Where to play</h2>
+  <p>All the games are at <a href="https://borkins.vercel.app/">borkins.vercel.app</a>. Pick a story and a version from the list. Each game’s title screen and help bar also link to its other versions and to the next part.</p>
+
+  <h2>Controls</h2>
+  <p><strong>On a keyboard:</strong> arrow keys or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move. <kbd>X</kbd> barks. <kbd>Enter</kbd> or <kbd>E</kbd> talks and looks. <kbd>I</kbd> opens your items. <kbd>M</kbd> mutes the sound. The bar under each game lists that game’s keys.</p>
+  <p><strong>In the RPGs</strong>, <kbd>Space</kbd> or <kbd>Enter</kbd> talks, rummages and confirms, and <kbd>X</kbd> also goes back in menus.</p>
+  <p><strong>In the Isometric games</strong>, <kbd>Space</kbd> jumps. Land on an enemy to stomp it; bark first to stun it. In Parts 8 to 10, <kbd>C</kbd> tells Belinda to sit, so you can jump from her back to reach high places; press it again and she follows you.</p>
+  <p><strong>On a phone or tablet</strong>, a joystick or d-pad and buttons appear under the game. Turning the device sideways gives a bigger picture.</p>
+
+  <h2>Lost?</h2>
+  <p>Most of the games show what to do next at the top of the screen. In the RPGs and Isometric games, characters with a <strong>!</strong> over their head have something new to tell you, and <kbd>I</kbd> shows what you’re carrying, often with a hint.</p>
+
+  <h2>Saving</h2>
+  <p>Each game saves your progress in your browser, on your own device, as you play. To carry on, choose <strong>Continue</strong> on its title screen; <strong>New Game</strong> starts over.</p>
+  <p>Saves stay in the browser and on the device where you made them: they don’t follow you to another phone, computer or browser. Clearing your browser’s history or site data for borkins.vercel.app erases them, and private or incognito windows usually forget them when you close the window. In the RPGs and Isometric games, finishing the game and watching the credits clears its save, ready for a fresh run.</p>
+
+  <h2>No sound?</h2>
+  <p>Browsers start a page’s sound only after you tap or press a key, so the music begins once you start playing. Check that the game isn’t muted (<kbd>M</kbd>), that your device’s volume is up, and on an iPhone or iPad that the silent switch is off.</p>
+
+  <h2>Something looks wrong</h2>
+  <p>Reload the page. If the game still misbehaves, make sure your browser is up to date; the games need a current version of Safari, Chrome, Edge or Firefox. If it keeps happening, please write and tell us what you see.</p>
+
+  <footer>
+    <a href="../">About the games</a><a href="../privacy/">Privacy</a>
+  </footer>
+</main>
+</body>
+</html>
