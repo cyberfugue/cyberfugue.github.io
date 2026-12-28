@@ -2,7 +2,7 @@
 
 The website for cyberfugue's apps, served by GitHub Pages from `main`.
 
-The front page, `index.html`, links to every app and game. When one is added, released or changes price, update its tile there and its line in the footer. `img/` holds only the front page's own pictures (Pace's icon and the share image); the rest come from each app's folder.
+The front page, `index.html`, links to every app and game. When one is added, released or changes price, update its tile there and its line in the footer. `img/` holds only the front page's share image; the other pictures come from each app's folder.
 
 Each immersive edition has its own folder, holding the app's three pages for the App Store, and these are the only copies of them:
 
@@ -11,9 +11,13 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | Other Worlds (eight books in one app) | https://cyberfugue.github.io/other-worlds/ | …/other-worlds/support/ | …/other-worlds/privacy/ |
 | Realms of Oz (the books of Oz in one app) | https://cyberfugue.github.io/worlds-of-oz/ | …/worlds-of-oz/support/ | …/worlds-of-oz/privacy/ |
 | Aeonfall | https://cyberfugue.github.io/aeonfall/ | …/aeonfall/support/ | …/aeonfall/privacy/ |
+| Other Worlds of Horror (not in the App Store yet) | https://cyberfugue.github.io/other-worlds-of-horror/ | …/other-worlds-of-horror/support/ | …/other-worlds-of-horror/privacy/ |
 | If I'm Gone | https://cyberfugue.github.io/if-im-gone/ | …/if-im-gone/support/ | …/if-im-gone/privacy/ |
 | Aeonfall II: The Unwound Hours | https://cyberfugue.github.io/aeonfall2/ | …/aeonfall2/support/ | …/aeonfall2/privacy/ |
 | The Borkins Games (web games at borkins.vercel.app) | https://cyberfugue.github.io/borkins/ | …/borkins/support/ | …/borkins/privacy/ |
+| Pace (iPhone only) | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
+
+Pace's App Store listing names those three addresses, so its pages stay at the root; `pace/` holds their pictures.
 
 Aeonfall II's marketing page links its map of the game, at https://cyberfugue.github.io/aeonfall2/map/: every world and the road to it, and Valoria drawn from its own ground. The map is generated in the game's repository (`node tools/gamemap.mjs` writes `HTML-guides/world-map.html`), and `aeonfall2/map/index.html` is a copy of that file. Copy it again after regenerating. The page's pictures are the game's own: the hero is its emblem over Thornby at dusk, and the phones are its App Store screenshots. Its support and privacy pages are the ones its App Store listing names.
 
