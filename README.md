@@ -11,6 +11,7 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | Aeonfall | https://cyberfugue.github.io/aeonfall/ | …/aeonfall/support/ | …/aeonfall/privacy/ |
 | If I'm Gone | https://cyberfugue.github.io/if-im-gone/ | …/if-im-gone/support/ | …/if-im-gone/privacy/ |
 | Aeonfall II: The Unwound Hours | https://cyberfugue.github.io/aeonfall2/ | …/aeonfall2/support/ | …/aeonfall2/privacy/ |
+| The Borkins Games (web games at borkins.vercel.app) | https://cyberfugue.github.io/borkins/ | …/borkins/support/ | …/borkins/privacy/ |
 
 Aeonfall II's marketing page links its map of the game, at https://cyberfugue.github.io/aeonfall2/map/: every world and the road to it, and Valoria drawn from its own ground. The map is generated in the game's repository (`node tools/gamemap.mjs` writes `HTML-guides/world-map.html`), and `aeonfall2/map/index.html` is a copy of that file. Copy it again after regenerating. The page's pictures are the game's own: the hero is its emblem over Thornby at dusk, and the phones are its App Store screenshots. Its support and privacy pages are the ones its App Store listing names.
 

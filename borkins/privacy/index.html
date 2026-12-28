@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Borkins Games: Privacy</title>
+<meta name="description" content="The privacy policy of the Borkins games, free pixel-art games played in the browser.">
+<link rel="icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<style>
+  /* the games' own dress: night-sky navy, butter gold and a pixel font for headings */
+  :root {
+    --night: #12112a; --panel: #1c1b3d; --ink: #f6f2e8; --ink-faint: #b8b4d8;
+    --gold: #ffcf3f; --pink: #ff7ab0; --mint: #9dff8a; --teal: #29e0c8; --violet: #c89aff;
+    --line: rgba(255, 207, 63, 0.28);
+    --pixel: "Press Start 2P", ui-monospace, monospace;
+    --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body { margin: 0; min-height: 100vh; color: var(--ink); font-family: var(--body); font-size: 1.08rem; line-height: 1.6;
+    background: radial-gradient(ellipse at 50% -10%, rgba(200,154,255,.18), transparent 60%), var(--night); -webkit-font-smoothing: antialiased; }
+  main { max-width: 40rem; margin: 0 auto; padding: calc(48px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(64px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px)); }
+  .kicker { font-family: var(--pixel); font-size: .62rem; letter-spacing: .12em; color: var(--pink); text-transform: uppercase; margin: 0; line-height: 1.8; }
+  h1 { font-family: var(--pixel); font-weight: 400; font-size: clamp(1.4rem, 6vw, 2.1rem); line-height: 1.35; margin: .6rem 0 1.2rem; color: var(--gold); text-shadow: 3px 3px 0 #000; }
+  h2 { font-family: var(--pixel); font-weight: 400; font-size: .85rem; line-height: 1.6; margin: 2.4rem 0 .7rem; color: var(--ink); }
+  p { margin: 0 0 .9rem; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  img.shot { display: block; width: 100%; height: auto; image-rendering: pixelated; border: 3px solid #000; box-shadow: 0 0 0 2px #4b5399; margin: .4rem 0 1rem; }
+  .contact { border: 2px solid var(--gold); padding: 1rem 1.2rem; margin: 0 0 1rem; background: var(--panel); box-shadow: 4px 4px 0 #000; }
+  .contact p { margin: 0; }
+  .contact a { overflow-wrap: anywhere; }
+  .hint { color: var(--ink-faint); font-size: .98rem; }
+  kbd { font-family: ui-monospace, monospace; font-size: .9em; background: var(--panel); border: 1px solid #4b5399; border-bottom-width: 2px; padding: 0 .35em; border-radius: 3px; }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--ink-faint); font-size: .95rem; }
+  footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">The Borkins Games</p>
+  <h1>Privacy policy</h1>
+  <p class="hint">Effective 28 December 2026</p>
+
+  <div class="contact">
+    <p>In short: the games collect no personal data. There are no accounts, no analytics, no advertising, no purchases, no cookies and no tracking, and nothing you do in a game is sent to us or anyone else.</p>
+  </div>
+
+  <h2>What the games keep, and where</h2>
+  <p>So that you can carry on where you left off, each game saves your progress, such as which room you’re in, what you’re carrying and how many poops you’ve found, in your browser’s local storage on your own device. It never leaves your device, and we can’t see it.</p>
+  <p>You can erase it at any time by clearing your browser’s site data for borkins.vercel.app. Finishing an RPG or Isometric game also clears that game’s save.</p>
+  <p>The silly names the games call you (“aka Richard Valley”) are picked at random from a list inside the game. They aren’t based on anything about you.</p>
+
+  <h2>Network</h2>
+  <p>Each game is a single web page that runs entirely in your browser. While you play, the games make no network requests of their own: they send nothing, load no ads and contain no analytics or tracking code. The links in the games only go to the other Borkins games and these pages.</p>
+
+  <h2>Hosting and fonts</h2>
+  <p>The games are hosted by <a href="https://vercel.com/legal/privacy-policy">Vercel</a>, and these pages by GitHub Pages. Both games and pages load their pixel fonts from Google Fonts. Like any website, these services receive the technical details every web request carries, such as your IP address and browser type, and may keep them briefly in their server logs under their own privacy policies. We don’t receive or use that information.</p>
+
+  <h2>Children</h2>
+  <p>The games are made to be enjoyed by all ages and collect no personal data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:cyberfugue@gmail.com?subject=Borkins%20privacy">cyberfugue@gmail.com</a>. Help with the games is on the <a href="../support/">support page</a>.</p>
+
+  <footer>
+    <a href="../">About the games</a><a href="../support/">Support</a>
+  </footer>
+</main>
+</body>
+</html>
