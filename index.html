@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>cyberfugue apps and games</title>
-<meta name="description" content="Every app and game by cyberfugue: The Borkins Games, Aeonfall, Aeonfall II, Realms of Oz, Other Worlds, Other Worlds of Horror, The Oz Books, If I'm Gone and Pace.">
+<meta name="description" content="Every app and game by cyberfugue: The Borkins Games, Aeonfall, Aeonfall II, Realms of Oz, Other Worlds, Other Worlds of Horror, If I'm Gone and Pace.">
 <link rel="canonical" href="https://cyberfugue.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cyberfugue.github.io/">
@@ -67,7 +67,8 @@ footer p { margin: 0; color: var(--dim); }
 
 @media (max-width: 960px) {
   article, article.slim { grid-column: span 6; }
-  #games article:first-of-type { grid-column: 1 / -1; }
+  #games article:first-of-type, #books article:first-of-type { grid-column: 1 / -1; }
+  #games article:last-of-type .art img { object-position: 50% 40%; }
 }
 @media (max-width: 600px) {
   article, article.slim { grid-column: 1 / -1; }
@@ -131,7 +132,7 @@ footer p { margin: 0; color: var(--dim); }
     </div>
   </article>
 
-  <article style="--c:#2b2530;--t:#f3e8cd;--f:400 34px 'IM Fell English',Georgia,serif">
+  <article class="slim" style="--c:#2b2530;--t:#f3e8cd;--f:400 34px 'IM Fell English',Georgia,serif">
     <div class="art"><img src="other-worlds/img/hero.jpg" alt="Six gilded arched windows, each looking into a different book" loading="lazy"></div>
     <div class="text">
       <h3><a href="other-worlds/">Other Worlds</a></h3>
@@ -140,21 +141,12 @@ footer p { margin: 0; color: var(--dim); }
     </div>
   </article>
 
-  <article style="--c:#7d231f;--t:#fff0e6;--f:400 28px 'Libre Baskerville',Georgia,serif">
+  <article class="slim" style="--c:#7d231f;--t:#fff0e6;--f:400 25px 'Libre Baskerville',Georgia,serif">
     <div class="art"><img src="other-worlds-of-horror/img/dracula.jpg" alt="A snowbound Carpathian pass at sunset" loading="lazy"></div>
     <div class="text">
       <h3><a href="other-worlds-of-horror/">Other Worlds of Horror</a></h3>
       <p>Dracula, Frankenstein, Jekyll and Hyde and more, read by a full cast with every voice placed around you. Enter the book. Survive the story.</p>
       <div class="get"><a href="other-worlds-of-horror/">See the book list</a><span>Coming soon</span></div>
-    </div>
-  </article>
-
-  <article style="--c:#f3e9c9;--t:#1c2a23;--f:400 34px 'Goudy Bookletter 1911',Georgia,serif;--at:50% 48%">
-    <div class="art"><img style="width:109%" src="oz/img/hero.jpg" alt="W. W. Denslow’s drawing of Dorothy, Toto and the Cowardly Lion" loading="lazy"></div>
-    <div class="text">
-      <h3><a href="oz/">The Oz Books</a></h3>
-      <p>All thirty-two public-domain Oz books, with every one of their original pictures and a map of every journey.</p>
-      <div class="get"><a href="oz/">Look inside</a><span>Coming soon</span></div>
     </div>
   </article>
 </section>
@@ -191,7 +183,6 @@ footer p { margin: 0; color: var(--dim); }
     <li><span>Realms of Oz</span><a href="worlds-of-oz/support/">Support</a><a href="worlds-of-oz/privacy/">Privacy</a></li>
     <li><span>Other Worlds</span><a href="other-worlds/support/">Support</a><a href="other-worlds/privacy/">Privacy</a></li>
     <li><span>Other Worlds of Horror</span><a href="other-worlds-of-horror/support/">Support</a><a href="other-worlds-of-horror/privacy/">Privacy</a></li>
-    <li><span>The Oz Books</span><a href="oz/support/">Support</a><a href="oz/privacy/">Privacy</a></li>
     <li><span>If I’m Gone</span><a href="if-im-gone/support/">Support</a><a href="if-im-gone/privacy/">Privacy</a></li>
     <li><span>Pace</span><a href="pace-support.html">Support</a><a href="pace-privacy.html">Privacy</a></li>
   </ul>
