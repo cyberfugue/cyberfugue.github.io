@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lanternfield: Stacks &amp; Sky</title>
+<meta name="description" content="A free 3D library in your browser. Take down any of 78,572 Project Gutenberg texts, read Wikipedia, watch films from the Internet Archive, then walk out of the doors into a very large world.">
+<link rel="canonical" href="https://cyberfugue.github.io/lanternfield/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/lanternfield/">
+<meta property="og:title" content="Lanternfield: Stacks &amp; Sky">
+<meta property="og:description" content="A free 3D library in your browser. Take down any of 78,572 Project Gutenberg texts, read Wikipedia, watch films from the Internet Archive, then walk out of the doors into a very large world.">
+<meta property="og:image" content="https://cyberfugue.github.io/lanternfield/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&family=EB+Garamond:ital@0;1&display=swap">
+<style>
+  /* the library's own dress: walnut, candlelight and brass */
+  :root { --night: #17100b; --panel: #251810; --ink: #f4e9d4; --faint: #cbb898; --gold: #f0b45a; --line: rgba(240,180,90,.3);
+    --head: "Cormorant SC", Georgia, serif; --body: "EB Garamond", Georgia, serif; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: var(--night); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--ink); font: 1.2rem/1.6 var(--body); }
+  main { max-width: 44rem; margin: 0 auto; padding: 40px max(18px, env(safe-area-inset-right, 0px)) calc(56px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px)); }
+  h1, h2 { font-family: var(--head); line-height: 1.15; color: var(--gold); }
+  h1 { font-weight: 700; font-size: clamp(2.5rem, 9vw, 4rem); margin: 0 0 .8rem; }
+  h1 small { display: block; font-size: .45em; font-weight: 500; color: var(--faint); }
+  h2 { font-weight: 600; font-size: 1.75rem; margin: 2.4rem 0 .6rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0 0 .4rem; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .hero { display: block; width: 100%; height: min(62vh, 620px); object-fit: cover; }
+  figure { margin: 1.4rem 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  figcaption, .hint { color: var(--faint); font-size: 1.05rem; }
+  figcaption { margin-top: .4rem; }
+  .play { display: inline-block; margin: .4rem 0 1rem; padding: .7rem 1.5rem; border-radius: 4px; background: var(--gold); color: #24160a; font: 700 1.3rem/1.3 var(--head); text-decoration: none; }
+  .play:hover { background: #ffd08a; }
+  .contact { border: 1px solid var(--gold); border-radius: 4px; background: var(--panel); padding: 1rem 1.2rem; margin: 0 0 1rem; }
+  .contact p { margin: 0; }
+  kbd { white-space: nowrap; font: .85em ui-monospace, monospace; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 0 .35em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  footer a { display: inline-block; padding: .5rem 0; margin-right: 1.2rem; }
+</style>
+</head>
+<body>
+<img class="hero" src="img/rotunda.jpg" width="1440" height="900" alt="A round, candlelit library hall with stained-glass windows, bookcases, a globe and a compass rose set into the floor">
+<main>
+  <h1>Lanternfield <small>Stacks &amp; Sky</small></h1>
+  <p>A candlelit library you can walk around in, with a very large world outside its doors. Take a book off the shelf and read it by the desk, or carry it out to a bench in the park.</p>
+  <a class="play" href="https://lanternfield-stacks.vercel.app/">Enter the library</a>
+  <p class="hint">Free, in your browser, on a phone, tablet or computer. No account.</p>
+
+  <h2>Every book has a place on the shelf</h2>
+  <p>The west wing holds Project Gutenberg’s whole catalogue: 78,572 texts in eighteen halls. Tap a spine to take the book down. It opens as parchment pages, and it remembers where you stopped.</p>
+  <figure>
+    <img src="img/shelves.jpg" width="1440" height="900" alt="A long hall of tall bookcases with a patterned red carpet and a stained-glass window at the far end" loading="lazy">
+    <figcaption>One of the eighteen halls. The titles on the spines are real, and so are the books.</figcaption>
+  </figure>
+
+  <h2>Two more wings</h2>
+  <p>North is the Wikipedia reading room, with live articles in 36 languages. South is the Archive, wired to the Internet Archive: a cinema, a listening room, a gallery, an arcade and old computers that run their old software. Put a film on the big screen and everyone in the room watches it together.</p>
+  <figure>
+    <img src="img/archive.jpg" width="1440" height="900" alt="An art-deco hall with white columns, a chequered floor, a round green desk and red cinema seats" loading="lazy">
+    <figcaption>The Archive.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/encyclopedia.jpg" width="1440" height="900" alt="A stone reading room with a chequered floor, long tables, a large globe and walls of encyclopedia volumes" loading="lazy">
+    <figcaption>The Wikipedia wing.</figcaption>
+  </figure>
+
+  <h2>Then go outside</h2>
+  <p>There’s a park, with rabbits, owls, changing weather and a day that lasts twenty minutes. In the hangar by the front door there’s a small aeroplane that really flies. Lanes lead off in every direction, past the park and the jungle around it, and there are roads, seas and moons beyond that. We won’t say what’s out there. Your atlas fills in as you find it.</p>
+  <figure>
+    <img src="img/dusk.jpg" width="1440" height="900" alt="The domed stone library at dusk, its lamps lit and its doors open, seen from a path across the lawn" loading="lazy">
+    <figcaption>The front entrance at dusk.</figcaption>
+  </figure>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>It’s free, with no ads, purchases or sign-up.</li>
+    <li>Other people walk here too. You can see them, and what they say. To keep to yourselves, add <kbd>?room=</kbd> and a name you’ve agreed on to the address. To be alone, add <kbd>?mp=off</kbd>.</li>
+    <li>Your place saves itself in your browser. You can also save it to a file and carry on from another device.</li>
+    <li>There’s a cat called Folio. You can stroke her.</li>
+  </ul>
+  <a class="play" href="https://lanternfield-stacks.vercel.app/">Enter the library</a>
+  <p class="hint">Lanternfield is unofficial. It isn’t made by or affiliated with Project Gutenberg, Wikipedia or the Internet Archive.</p>
+
+  <footer><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="mailto:cyberfugue@gmail.com?subject=Lanternfield">cyberfugue@gmail.com</a></footer>
+</main>
+</body>
+</html>
