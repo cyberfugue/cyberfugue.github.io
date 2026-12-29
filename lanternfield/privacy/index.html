@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lanternfield: Privacy</title>
+<meta name="description" content="The privacy policy of Lanternfield, a free 3D library in the browser.">
+<link rel="canonical" href="https://cyberfugue.github.io/lanternfield/privacy/">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&family=EB+Garamond:ital@0;1&display=swap">
+<style>
+  /* the library's own dress: walnut, candlelight and brass */
+  :root { --night: #17100b; --panel: #251810; --ink: #f4e9d4; --faint: #cbb898; --gold: #f0b45a; --line: rgba(240,180,90,.3);
+    --head: "Cormorant SC", Georgia, serif; --body: "EB Garamond", Georgia, serif; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: var(--night); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--ink); font: 1.2rem/1.6 var(--body); }
+  main { max-width: 44rem; margin: 0 auto; padding: 40px max(18px, env(safe-area-inset-right, 0px)) calc(56px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px)); }
+  h1, h2 { font-family: var(--head); line-height: 1.15; color: var(--gold); }
+  h1 { font-weight: 700; font-size: clamp(2.5rem, 9vw, 4rem); margin: 0 0 .8rem; }
+  h1 small { display: block; font-size: .45em; font-weight: 500; color: var(--faint); }
+  h2 { font-weight: 600; font-size: 1.75rem; margin: 2.4rem 0 .6rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0 0 .4rem; }
+  a { color: var(--gold); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .hero { display: block; width: 100%; height: min(62vh, 620px); object-fit: cover; }
+  figure { margin: 1.4rem 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  figcaption, .hint { color: var(--faint); font-size: 1.05rem; }
+  figcaption { margin-top: .4rem; }
+  .play { display: inline-block; margin: .4rem 0 1rem; padding: .7rem 1.5rem; border-radius: 4px; background: var(--gold); color: #24160a; font: 700 1.3rem/1.3 var(--head); text-decoration: none; }
+  .play:hover { background: #ffd08a; }
+  .contact { border: 1px solid var(--gold); border-radius: 4px; background: var(--panel); padding: 1rem 1.2rem; margin: 0 0 1rem; }
+  .contact p { margin: 0; }
+  kbd { white-space: nowrap; font: .85em ui-monospace, monospace; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 0 .35em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  footer a { display: inline-block; padding: .5rem 0; margin-right: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="hint">Effective 29 December 2026</p>
+  <div class="contact"><p>In short: there are no accounts, ads, analytics or tracking, and we don’t keep any information about you. But Lanternfield is a shared world, so other visitors can see your name, where you are and what you say, and your browser connects directly to theirs.</p></div>
+
+  <h2>What stays on your device</h2>
+  <p>Your place, inventory, atlas, settings, recent books and the name and colour you choose are kept in your browser’s own storage. We can’t see them. Clearing your browser’s site data for lanternfield-stacks.vercel.app erases them.</p>
+  <p>If you use <strong>Save your place</strong>, the file goes wherever you put it. If that’s a cloud drive, that service’s own policy applies. We don’t receive it.</p>
+
+  <h2>What other visitors can see</h2>
+  <p>While you’re in the world, your browser sends the other people there your chosen name and colour, your position, what you’re wearing, carrying or riding in, what’s playing on a shared screen, and anything you type in Talk. We have no server in between and keep no copy. Please don’t use your real name or say anything private.</p>
+  <p>These connections go straight from browser to browser (WebRTC). That means the other people’s browsers, and anyone technically minded using one, can learn your IP address. To find each other, browsers use public Nostr relays run by third parties and connection helpers run by Google and Cloudflare, which also see your IP address.</p>
+  <p>To avoid all of this, open Lanternfield at <a href="https://lanternfield-stacks.vercel.app/?mp=off">lanternfield-stacks.vercel.app/?mp=off</a>. No connection to other visitors is made.</p>
+
+  <h2>Talking to characters</h2>
+  <p>The characters in the world are written in advance or run inside your browser. What you type to the Time Traveller isn’t sent to anyone.</p>
+
+  <h2>Books, articles and films</h2>
+  <p>Books come from our host, which fetches them from Project Gutenberg when it needs to. Wikipedia articles, and films, music and software from the Internet Archive, come straight from those sites to your browser. They receive what you search for and open, along with your IP address and browser type. Their own policies apply: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://archive.org/about/terms.php">Internet Archive</a>, <a href="https://www.gutenberg.org/policy/privacy_policy.html">Project Gutenberg</a>.</p>
+
+  <h2>Hosting</h2>
+  <p>Lanternfield is hosted by <a href="https://vercel.com/legal/privacy-policy">Vercel</a> and these pages by GitHub Pages. Fonts come from Google Fonts, and Lanternfield’s 3D code library from Cloudflare’s cdnjs. Like any web service, they receive your IP address and browser type and may keep them briefly in their logs.</p>
+
+  <h2>Children</h2>
+  <p>We don’t knowingly collect personal information from anyone, including children. Because the shared world has unmoderated chat with strangers, and the library’s collections aren’t filtered by age, children should use it with an adult, preferably with <kbd>?mp=off</kbd>.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:cyberfugue@gmail.com?subject=Lanternfield">cyberfugue@gmail.com</a>.</p>
+
+  <footer><a href="../">About Lanternfield</a><a href="../support/">Support</a></footer>
+</main>
+</body>
+</html>

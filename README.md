@@ -15,11 +15,14 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | If I'm Gone | https://cyberfugue.github.io/if-im-gone/ | …/if-im-gone/support/ | …/if-im-gone/privacy/ |
 | Aeonfall II: The Unwound Hours | https://cyberfugue.github.io/aeonfall2/ | …/aeonfall2/support/ | …/aeonfall2/privacy/ |
 | The Borkins Games (web games at borkins.vercel.app) | https://cyberfugue.github.io/borkins/ | …/borkins/support/ | …/borkins/privacy/ |
+| Lanternfield (web, at lanternfield-stacks.vercel.app) | https://cyberfugue.github.io/lanternfield/ | …/lanternfield/support/ | …/lanternfield/privacy/ |
 | Pace | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
 
 Pace's App Store listing names those three addresses, so its pages stay at the root; `pace/` holds their pictures.
 
 Aeonfall II's marketing page links its map of the game, at https://cyberfugue.github.io/aeonfall2/map/: every world and the road to it, and Valoria drawn from its own ground. The map is generated in the game's repository (`node tools/gamemap.mjs` writes `HTML-guides/world-map.html`), and `aeonfall2/map/index.html` is a copy of that file. Copy it again after regenerating. The page's pictures are the game's own: the hero is its emblem over Thornby at dusk, and the phones are its App Store screenshots. Its support and privacy pages are the ones its App Store listing names.
+
+Lanternfield's pictures are screenshots of the world itself. Its pages leave the far places out on purpose, because finding them is the point. Its privacy page describes how visitors' browsers connect to each other (`net.js` in its repository); update it if that changes.
 
 The Oz Books became Realms of Oz, so `oz/` forwards to `worlds-of-oz/`. Its support and privacy pages stay up.
 
