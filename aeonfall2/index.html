@@ -99,6 +99,15 @@
     .trailers figure { flex: 0 0 auto; width: min(15rem, 68vw); scroll-snap-align: start; }
   }
 
+  /* more scenes, wide, each saying whether the purchase opens it */
+  .scenes { display: grid; grid-template-columns: 1fr; gap: clamp(1rem, 3vw, 1.6rem); max-width: 68rem; margin: 1.6rem auto 0; }
+  .scenes figure { margin: 0; }
+  .scenes img { width: 100%; border: 1px solid rgba(224,184,74,.35); }
+  .scenes figcaption { margin-top: .5rem; font-size: .95rem; line-height: 1.4; color: var(--ink-faint); text-align: center; }
+  .scenes figcaption strong { display: block; font-family: var(--display); font-weight: 400; letter-spacing: .08em; color: var(--bright); font-size: 1rem; }
+  @media (min-width: 600px) { .scenes { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { .scenes { grid-template-columns: repeat(3, 1fr); } }
+
   .about { max-width: 40rem; margin: 0 auto; }
   .about p { margin: 0 0 1rem; }
   footer { padding: 2.5rem var(--gutter) calc(2.5rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); text-align: center; color: var(--ink-faint); font-size: .95rem; }
@@ -199,7 +208,7 @@
     <article class="feature">
       <div>
         <div class="num">V</div>
-        <h3>The shops of 1990</h3>
+        <h3>The shops of the nineties</h3>
         <p>Wander the Prairie Crossing Galleria on its opening day, rent a tape at ReelTown Video, and tune an old television to public-domain programmes. Walk two film lots in Los Angeles, every stage of them open.</p>
       </div>
       <div class="phone"><img src="img/galleria.jpg" alt="The Prairie Crossing Galleria: a food court of shop counters beside an indoor wood" width="780" height="1696" loading="lazy"></div>
@@ -236,6 +245,24 @@
 
 <section style="padding-top:0">
   <div class="wrap center">
+    <h2>More of the road</h2>
+    <p>Scenes from the game, as it looks on a wide screen.</p>
+  </div>
+  <div class="scenes">
+    <figure><img src="img/wide-company.jpg" alt="The hero with Garrick, Tessa and Princess Lyra on the green at Vale’s Hollow" width="1280" height="720" loading="lazy"><figcaption><strong>Friends for the road</strong>Free, in Valoria</figcaption></figure>
+    <figure><img src="img/wide-combat.jpg" alt="The hero and companions fighting orcs in Vale’s Hollow" width="1280" height="720" loading="lazy"><figcaption><strong>Steel when it is needed</strong>Free, in Valoria</figcaption></figure>
+    <figure><img src="img/wide-ship.jpg" alt="A small sailing ship off the coast of Valoria" width="1280" height="720" loading="lazy"><figcaption><strong>Take the helm</strong>Free, in Valoria</figcaption></figure>
+    <figure><img src="img/wide-spellbook.jpg" alt="The spellbook open at its cantrips, each with its Latin song" width="1280" height="720" loading="lazy"><figcaption><strong>The Craft of Song</strong>Free, in Valoria</figcaption></figure>
+    <figure><img src="img/wide-time-machine.jpg" alt="The Time Machine and its dial of ages, from 1000 AD to 3050 AD" width="1280" height="720" loading="lazy"><figcaption><strong>The Time Machine</strong>Part of the one purchase</figcaption></figure>
+    <figure><img src="img/wide-thebes.jpg" alt="A scribe’s mud-brick house among palms in Thebes" width="1280" height="720" loading="lazy"><figcaption><strong>Thebes, 1250 BC</strong>Part of the one purchase</figcaption></figure>
+    <figure><img src="img/wide-new-meridian.jpg" alt="A glass-walled tower room in New Meridian, above autumn trees" width="1280" height="720" loading="lazy"><figcaption><strong>New Meridian, 2241</strong>Part of the one purchase</figcaption></figure>
+    <figure><img src="img/wide-age-of-dragons.jpg" alt="Queen Ysolde’s hall in Caerwyn’s Age of Dragons" width="1280" height="720" loading="lazy"><figcaption><strong>The Age of Dragons</strong>Part of the one purchase</figcaption></figure>
+    <figure><img src="img/wide-vesh.jpg" alt="The reed platforms of Vesh, standing on the sea" width="1280" height="720" loading="lazy"><figcaption><strong>Vesh, a reed-city on the sea</strong>Part of the one purchase</figcaption></figure>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
     <h2>The map of the game</h2>
     <p>Every world and the road that reaches it, and Valoria drawn from its own ground, with its towns, delves and landings marked.</p>
   </div>
@@ -248,14 +275,14 @@
 <section style="padding-top:0">
   <div class="wrap center">
     <h2>The whole chronicle</h2>
-    <p>Everything is in the game from the first tap.</p>
+    <p>Valoria is free. One purchase opens all the rest.</p>
   </div>
   <div class="offer">
     <div class="card whole">
       <h3>In the game</h3>
       <ul>
         <li>Over a hundred quests, and an optional finale on Thornby green</li>
-        <li>Four schools of magic, each with its own words of power</li>
+        <li>Four schools of magic, each with its own songs, sung in plain Latin</li>
         <li>Dozens of companions, each with a road of their own that ends in a friendship</li>
         <li>Swords, bows, blasters and spells, in real-time combat</li>
         <li>A house to build wall by wall, ships to sail, and a library of real public-domain books</li>
