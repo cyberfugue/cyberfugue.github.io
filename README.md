@@ -16,9 +16,10 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | Aeonfall II: The Unwound Hours | https://cyberfugue.github.io/aeonfall2/ | …/aeonfall2/support/ | …/aeonfall2/privacy/ |
 | The Borkins Games (web games at borkins.vercel.app) | https://cyberfugue.github.io/borkins/ | …/borkins/support/ | …/borkins/privacy/ |
 | Lanternfield (web, at lanternfield-stacks.vercel.app) | https://cyberfugue.github.io/lanternfield/ | …/lanternfield/support/ | …/lanternfield/privacy/ |
+| Ring World (web, at ring-world.vercel.app) | https://cyberfugue.github.io/ring-world/ | …/ring-world/support/ | …/ring-world/privacy/ |
 | Pace | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
 
-Ring World (web, at ring-world.vercel.app) has a tile only, which opens the game. `ring-world/img/` holds the tile's picture, a view from the game.
+Ring World's pictures are views from the game itself. Its privacy page says the game stores one save in the browser and contacts only Vercel and Google Fonts; update it if that changes.
 
 Pace's App Store listing names those three addresses, so its pages stay at the root; `pace/` holds their pictures.
 

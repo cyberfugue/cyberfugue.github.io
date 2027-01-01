@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ring World</title>
+<meta name="description" content="Larry Niven’s Ringworld at its true size, free in your browser. Walk, ride and fly a ribbon of land 597 million miles round, from a meadow under the Arch to the far side of the star.">
+<link rel="canonical" href="https://cyberfugue.github.io/ring-world/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cyberfugue.github.io/ring-world/">
+<meta property="og:title" content="Ring World">
+<meta property="og:description" content="Larry Niven’s Ringworld at its true size, free in your browser. Walk, ride and fly a ribbon of land 597 million miles round, from a meadow under the Arch to the far side of the star.">
+<meta property="og:image" content="https://cyberfugue.github.io/ring-world/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+  /* the game's own dress: deep teal, pale ink and the flycycle's orange */
+  :root { --deep: #0e2a30; --panel: #163a41; --ink: #eef6f4; --faint: #b3cac9; --hot: #ff8a60; --line: rgba(238,246,244,.24); color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: var(--deep); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--ink); font: 1.125rem/1.6 Jost, system-ui, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 40px max(18px, env(safe-area-inset-right, 0px)) calc(56px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px)); }
+  h1, h2 { line-height: 1.15; font-weight: 500; }
+  h1 { font-size: clamp(2.5rem, 9vw, 4rem); margin: 0 0 .8rem; }
+  h2 { font-size: 1.6rem; margin: 2.4rem 0 .6rem; }
+  p, ul, table { margin: 0 0 1rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0 0 .4rem; }
+  strong { font-weight: 600; }
+  a { color: var(--hot); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .hero { display: block; width: 100%; height: min(62vh, 620px); object-fit: cover; object-position: 54% 60%; }
+  figure { margin: 1.4rem 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  figcaption, .hint { color: var(--faint); font-size: 1rem; }
+  figcaption { margin-top: .4rem; }
+  .play { display: inline-block; margin: .4rem 0 1rem; padding: .7rem 1.5rem; border-radius: 99px; background: var(--hot); color: #10201f; font-weight: 600; text-decoration: none; }
+  .play:hover { background: #ffa685; }
+  .contact { border-radius: 6px; background: var(--panel); padding: 1rem 1.2rem; margin: 0 0 1rem; }
+  .contact p { margin: 0; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .8rem .5rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  th { color: var(--faint); }
+  kbd { white-space: nowrap; font: .85em ui-monospace, monospace; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 0 .35em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  footer a { display: inline-block; padding: .5rem 0; margin-right: 1.2rem; }
+</style>
+</head>
+<body>
+<img class="hero" src="img/meadow.jpg" width="1440" height="810" alt="A green meadow with a red flycycle and a glass-nosed ship, a pale mountain behind the trees, and a banded arch rising into the sky">
+<main>
+  <h1>Ring World</h1>
+  <p>A ribbon of land a million miles wide, bent into a hoop round a star. This is the world of Larry Niven’s <i>Ringworld</i> in 3D, and it’s all here at full size: one metre in the game is one metre on the ring.</p>
+  <a class="play" href="https://ring-world.vercel.app/">Step outside</a>
+  <p class="hint">Free, in your browser, on a phone, tablet or computer. No account.</p>
+
+  <h2>Start in a meadow</h2>
+  <p>You begin on foot, with a flycycle and a ship close by. The striped line climbing the sky is the Arch: the rest of the ring, rising away from you and over the top of the sun. The dark bands on it are places where it’s night.</p>
+
+  <h2>Then go anywhere</h2>
+  <p>Pick one of twenty places and the ship flies you there, or take the controls and go where you like. Climb until the air runs out and the whole ring hangs in front of you. Go over the thousand-mile wall at the edge and see what the builders left on the outside.</p>
+  <figure>
+    <img src="img/fist-of-god.jpg" width="1440" height="810" alt="Looking down into the hollow top of a huge bare mountain, with stars showing through a round black hole at the bottom and clouds and coastlines far below" loading="lazy">
+    <figcaption>Fist-of-God is a thousand miles high, with a hole through the world at the top. You can fly down it.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/earth.jpg" width="1440" height="810" alt="The continents of Earth laid out flat in a round map in a blue ocean, with Antarctica as a ring round the edge and scattered cloud" loading="lazy">
+    <figcaption>The Map of Earth, full size, in the Great Ocean. You can fly to where London or Rio would be.</figcaption>
+  </figure>
+
+  <h2>Weather that carries on without you</h2>
+  <p>Clouds drift in real time, even while you’re away. Forests get rain, high ground gets snow, and there’s fog and thunder. Or choose the weather you’d like from the menu.</p>
+  <figure>
+    <img src="img/eye-storm.jpg" width="1440" height="810" alt="A white spiral storm shaped like an eye, lying on its side above a pale plain" loading="lazy">
+    <figcaption>The Eye Storm. Air is falling out through a hole in the floor, and the hurricane round it lies on its side.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/night.jpg" width="1440" height="810" alt="People standing round a fire among domed houses at night, with pine trees and stars behind" loading="lazy">
+    <figcaption>Night in Weavers’ Ring. People there will talk to you.</figcaption>
+  </figure>
+
+  <h2>True sizes</h2>
+  <table>
+    <tr><th scope="row">Round the ring</th><td>597 million miles</td></tr>
+    <tr><th scope="row">Across it</th><td>997,000 miles</td></tr>
+    <tr><th scope="row">Rim walls</th><td>1,000 miles high</td></tr>
+    <tr><th scope="row">Spin</th><td>770 miles a second</td></tr>
+    <tr><th scope="row">Day</th><td>30 hours, in real time</td></tr>
+    <tr><th scope="row">Shadow squares</th><td>20, each 2.5 by 1 million miles</td></tr>
+  </table>
+  <p>Those come from the books. The books leave some things open, such as the lie of the land and where the shadow squares ride, and the game fills those in. Your ship is also far faster than light, because at 770 miles an hour the far side would take 44 years.</p>
+  <a class="play" href="https://ring-world.vercel.app/">Step outside</a>
+  <p class="hint">Ring World is unofficial. It isn’t connected with Larry Niven or the publishers of the books.</p>
+
+  <footer><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="mailto:cyberfugue@gmail.com?subject=Ring%20World">cyberfugue@gmail.com</a></footer>
+</main>
+</body>
+</html>
