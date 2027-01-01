@@ -18,6 +18,8 @@ Each immersive edition has its own folder, holding the app's three pages for the
 | Lanternfield (web, at lanternfield-stacks.vercel.app) | https://cyberfugue.github.io/lanternfield/ | …/lanternfield/support/ | …/lanternfield/privacy/ |
 | Pace | https://cyberfugue.github.io/pace-marketing.html | …/pace-support.html | …/pace-privacy.html |
 
+Ring World (web, at ring-world.vercel.app) has a tile only, which opens the game. `ring-world/img/` holds the tile's picture, a view from the game.
+
 Pace's App Store listing names those three addresses, so its pages stay at the root; `pace/` holds their pictures.
 
 Aeonfall II's marketing page links its map of the game, at https://cyberfugue.github.io/aeonfall2/map/: every world and the road to it, and Valoria drawn from its own ground. The map is generated in the game's repository (`node tools/gamemap.mjs` writes `HTML-guides/world-map.html`), and `aeonfall2/map/index.html` is a copy of that file. Copy it again after regenerating. The page's pictures are the game's own: the hero is its emblem over Thornby at dusk, and the phones are its App Store screenshots. Its support and privacy pages are the ones its App Store listing names.
